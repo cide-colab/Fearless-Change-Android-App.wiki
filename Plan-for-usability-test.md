@@ -50,7 +50,7 @@ Please name the currrently shown random cards. Afterwards refresh them to get a 
 
 Was it easy to find the overview of all cards?
 
-## 4. Open the detailed information of a card.
+### 4. Open the detailed information of a card.
 
 Open any card from the overview and find the detailed information of this card.
 
