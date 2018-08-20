@@ -1,1 +1,38 @@
-Welcome to the FearlessChange wiki!
+
+At the beginning of the project we did a conceptual meeting with the whole team to gather ideas for possible features of the app. One of the features we thought about was a Trouble Shooting for patterns. With the help of this feature it should be possible to find certain cards, which would help to solve a problem the user discovered in his change initiative. The user would have to give certain information about the change he is involved in and would receive a set of cards helpful for this kind of change situation. This approach was derived from the Trouble Shooting feature of Microsoft Windows. It should be a step by step assistant that asks you to give information, starting very general and drilling down into detail with every further question. 
+The conceptual team did put some effort in creating possible paths for this feature but struggled to gain any results, that would have been beneficial for the user of the app. In the following section the findings of the conceptual team regarding the Trouble Shooting for patterns are displayed.
+At first, we have a general classification of the change the user wants to support. Afterwards for every “path” there should be individual refinements. For every path we list the possible patterns that address them.
+During the development of the app and of features we discovered, that the feature of Trouble Shooting would not fit into the navigation schema of our app. Inside the conceptual team we had some intense discussions whether this feature would be beneficial or not. At the end we decided not to include this feature into our app, because it would not comply into the navigation of the app. The most important factor to abandon the feature was the fact, that the conceptual team does not have enough experience with the pattern cards to categories them into subgroups. Even Mary Lynn Manns and Linda Rising could not categorize the cards, which clarifies that this is no easy task to tackle. Furthermore, it became clear that it is very complicated to divide the cards into general topics. For example, the pattern cards for the scope of ‘Personal Change’ only change slightly, another reason for us to abandon the feature. Maybe a kind of categorization can be added in a further development cycle of the app or we can use the findings and integrate them in a new style of a feature like card sets, that are only divided in the general Classifications. 
+
+
+First general Classification:
+
+1.	Personal Change (a short path for all the personal changes) Niclas
+2.	Change in a big organization Fatemeh
+3.	Change in a small organization Prakhar
+4.	Changing an exciting process
+5.	Introducing a new process
+ 
+Personal Change
+1.	Change yourself 
+1.1.	Change of personal habits 
+1.1.1.	General habits
+1.1.1.1.	Patterns: Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Wake-Up Call, Ask for Help, Baby Steps, Just Do It, Small Success, Sincere Appreciation 
+1.1.2.	Addictions
+1.1.2.1.	Patterns: Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection
+
+1.2.	Change of your lifestyle
+1.2.1.	Health related change
+1.2.1.1.	Patterns: Concrete Action Plan, Easier Path, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation  
+1.2.2.	Change of your environment (due to move, etc.)
+1.2.2.1.	Patterns: Accentuate the positive, Concrete Action Plan, Evolving Vision, Know Yourself, Low Hanging Fruit, Ask for Help, Next Steps, Shoulder to Cry On, Small Success, 
+1.2.3.	Structural change of daily schedule
+1.2.3.1.	Patterns: Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, 
+
+
+1.3.	Change of personal attitude
+1.3.1.	Become a more positive human being
+1.3.1.1.	Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Small Successes
+1.3.2.	Be a more open-minded human being
+1.3.2.1.	Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
+
