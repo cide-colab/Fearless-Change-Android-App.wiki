@@ -11,13 +11,13 @@ will aim to justify the navigation concept of the app.
 ## Greeting of the proband
 ### Short explanation of the test
 ## General Information
-### Test object: App for fearless change cards
-### Duration: max. 10 minutes per person
-### Protocoling of test
-### Statement of agreement
-## Instruction for the test
-### Think Aloud
-## Clarify that the test is about the quality of the app and not the skills of the proband
+Test object: App for fearless change cards
+Duration: max. 10 minutes per person
+Protocoling of test will be done by another person
+Statement of agreement, that behaviour and statements mentioned will be protocolled
+Instruction for the test:
+Think Aloud
+Clarify that the test is about the quality of the app and not the skills of the proband
 ## Start the app on the smartphone for testing
 
 # 2. Scenarios
@@ -70,18 +70,18 @@ If not what kind of a symbol would you like?
 
 # 3. Questions
 
-##1. Regarding the app in general:
-###1.1. Did you like the design and color schema of the app?
-###1.2. What is a possible purpose of this app? What can be supported by the app?
-##2. Regarding the cards inside the app:
-###2.1. Was the information on the app clearly structured?
-###2.2. Did you like the separation of general and detailed information?
-###2.3. Was it clear that you could get detailed information by swiping to the side?
-###2.4. Did you notice a possibility to add personal notes to a card?
-##3. Regarding the navigation inside the app:
-###3.1. Was it clear how to access the overview of all card?
-###3.2. Was it clear how to access the favorites?
-###3.3. Did you expect the scrolling inside the main menu?
-#4. Regarding the search inside the app:
-###4.1. Was it clear to you how to access the search inside the app?
-###4.2. Did you find the card you were looking for?
+## 1. Regarding the app in general:
+### 1.1. Did you like the design and color schema of the app?
+### 1.2. What is a possible purpose of this app? What can be supported by the app?
+## 2. Regarding the cards inside the app:
+### 2.1. Was the information on the app clearly structured?
+### 2.2. Did you like the separation of general and detailed information?
+### 2.3. Was it clear that you could get detailed information by swiping to the side?
+### 2.4. Did you notice a possibility to add personal notes to a card?
+## 3. Regarding the navigation inside the app:
+### 3.1. Was it clear how to access the overview of all card?
+### 3.2. Was it clear how to access the favorites?
+### 3.3. Did you expect the scrolling inside the main menu?
+# 4. Regarding the search inside the app:
+### 4.1. Was it clear to you how to access the search inside the app?
+### 4.2. Did you find the card you were looking for?
