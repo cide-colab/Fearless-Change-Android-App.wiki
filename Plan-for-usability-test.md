@@ -42,7 +42,9 @@ What is your first impression of the app?
 Which parts of the app do you like?
 Is there something you don’t like or understand?
 
-### 2. Name the currently displayed random cards and refresh them to get a new set of random cards.
+### 2. Name the currently displayed random cards
+
+Please name the currrently shown random cards. Afterwards refresh them to get a new set of random cards.
 
 ### 3. Overview of all cards Open the overview menu for all fearless change pattern cards.
 
