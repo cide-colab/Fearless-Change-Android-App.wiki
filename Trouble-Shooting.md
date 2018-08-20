@@ -16,11 +16,11 @@ First general Classification:
 4.	Changing an exciting process
 5.	Introducing a new process
  
-Personal Change
+# **Personal Change**
 
-1. Change yourself 
+## 1. Change yourself 
 
-1.1. Change of personal habits 
+### 1.1. Change of personal habits 
 
 **1.1.1. General habits**
 
@@ -30,7 +30,7 @@ Personal Change
 
 1.1.2.1. Patterns: Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection
 
-1.2. Change of your lifestyle
+### 1.2. Change of your lifestyle
 
 **1.2.1. Health related change**
 
@@ -45,7 +45,7 @@ Personal Change
 1.2.3.1. Patterns: Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, 
 
 
-1.3. Change of personal attitude
+### 1.3. Change of personal attitude
 
 **1.3.1. Become a more positive human being**
 
