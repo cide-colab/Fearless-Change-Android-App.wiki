@@ -42,7 +42,7 @@ First general Classification:
 
 **1.2.3. Structural change of daily schedule**
 
-1.2.3.1. Patterns: Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, 
+1.2.3.1. Patterns: Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection
 
 
 ### 1.3. Change of personal attitude
