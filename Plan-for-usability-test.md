@@ -12,11 +12,17 @@ will aim to justify the navigation concept of the app.
 ### Short explanation of the test
 ## General Information
 Test object: App for fearless change cards
+
 Duration: max. 10 minutes per person
+
 Protocoling of test will be done by another person
+
 Statement of agreement, that behaviour and statements mentioned will be protocolled
+
 Instruction for the test:
-Think Aloud
+
+Think Aloud Test - please tell us what you think while using the app. Share your unfiltered thoughts with us.
+
 Clarify that the test is about the quality of the app and not the skills of the proband
 ## Start the app on the smartphone for testing
 
