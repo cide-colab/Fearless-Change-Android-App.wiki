@@ -14,25 +14,41 @@ First general Classification:
 5.	Introducing a new process
  
 Personal Change
+
 1.	Change yourself 
+
 1.1.	Change of personal habits 
+
 1.1.1.	General habits
+
 1.1.1.1.	Patterns: Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Wake-Up Call, Ask for Help, Baby Steps, Just Do It, Small Success, Sincere Appreciation 
+
 1.1.2.	Addictions
+
 1.1.2.1.	Patterns: Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection
 
 1.2.	Change of your lifestyle
+
 1.2.1.	Health related change
+
 1.2.1.1.	Patterns: Concrete Action Plan, Easier Path, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation  
+
 1.2.2.	Change of your environment (due to move, etc.)
-1.2.2.1.	Patterns: Accentuate the positive, Concrete Action Plan, Evolving Vision, Know Yourself, Low Hanging Fruit, Ask for Help, Next Steps, Shoulder to Cry On, Small Success, 
+
+1.2.2.1.	Patterns: Accentuate the positive, Concrete Action Plan, Evolving Vision, Know Yourself, Low Hanging Fruit, Ask for Help, Next Steps, Shoulder to Cry On, Small Success
+
 1.2.3.	Structural change of daily schedule
+
 1.2.3.1.	Patterns: Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, 
 
 
 1.3.	Change of personal attitude
+
 1.3.1.	Become a more positive human being
+
 1.3.1.1.	Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Small Successes
+
 1.3.2.	Be a more open-minded human being
+
 1.3.2.1.	Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 
