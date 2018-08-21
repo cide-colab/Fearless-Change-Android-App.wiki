@@ -8,10 +8,10 @@ Here are some examples of apps every one of us liked:
 
 With the help of this input and a first glance of the Fearless Change Patterns we collected posssible features for the app. We assembled the features with the help of post-it cards, which we arrenged on a board. In the next step we discussed the features we colleted and decided weather they were useful or not. At the end of this phase we arranged the cards on the board asigned to different development scopes. 
 
+## Collection of features for the app at the start of the project
+
 ![Feature Collection](https://lh3.googleusercontent.com/jKWr48x-CgmdhTToJ5BBKvje8uZrRTpLa3ptMas9m32wxyGVqZ4fQhiZAoifpy4XHVWSb0kVA8qeNQYPDRrsXvgQybY3vRO-fgw_Z5dxyVLNwxCuvUsS-54R0Ca0iilyjbfkiSMRBDpgE9AwmU6QsF8tHBBOM2Wv0uVAUeVcGSwvmw7DwJAQkammzBJsUQcQ4u5EBRaTDJEV43H8dAHLy-u7zqKH4PYjCD0uzgLbBtMU-hgjg5mie_1Kpidgk2q-w0NfwddmO0hYEfi-G6tVDC8nlFnrlvWNlI9tTveqUrf5Ny-NWLHGlMBxMmmamCCle8_dp2Ux0XscpenPeuJ0tBj-0vZGTdKEsXW7ULNGofzM7mruH__45O6VcVU9VsrU5ZpUyZuybXF2IWmL1ALNiTAZ2mKVw5muXGmc9bqZsE0GWL9qXSbhL8UWrjyCIwbVNwC-FdsIPG_L9S-cMh5hSNHto8598ZFLnWySm4g-K-c3WXp5XH0-W9MJic5LmBcxJ0rr-J1oDC0HAVOB0cSdPg3P_QyZzacqr1Wvh5TiLxy3DYfhZw1Vr_u5-Kg29Roz7ECNXc0hYKgBJSoIeOR0HDINkZiQkg-DlU7439w=w692-h763-no)
 **Illustration 1: Possible feature of the app**
-
-## Collection of features for the app at the start of the project
 
 In the picture above you can see the features we thought about in the first step of the conceptual phase of the project.
 The features of the first increment will all be included in the final version of the app except from the Multilanguage support, because we did not get any data for further languages of the pattern cards. But multilanguage support can be easily added in another future development iteration. Even some features that were originally planed for the upcoming iterations were implemented for the final version of our app. 
