@@ -19,4 +19,10 @@ The features of the first increment will all be included in the final version of
 The tutorial that open at the first start of the app will also be implemented till the end of the project, because it is a very important feature that is necessary for the publishing of the app inside the Play Store. Also, the search functionality will be included in the final app version of this project, because it will increase the usability of the app massively. In addition, you can mark cards ass your personal favorites and add personal notes for every card inside the app. 
 
 In our first prototype of the app there was no Start-screen, because it seemed unnecessary for our app, since the first increment of our app should only be able to show all the cards. Due to the fact, that we implemented more features than originally stated at the beginning of the project, we also added the Start-screen to the final version of the app and it became the screen with the most information inside our app. The huge benefit of that is, that the user can access lots of features at the first sight of the app.
+
+## First Notation of the cards
+
+![Notation of the cards](https://lh3.googleusercontent.com/YdvBGLfCY40-wwmmCKLxyT030ahbWwVwWauWVFflixP3QL9H5pWLYVW6Tsqyo2r6Qg-W5l_3DYK2rfYEP2o2fBiqhgszECVYcQAOWlYdwRq6N7XY7Cx6VPHM6krcbZkHAu7AAS-y68THgvzCefqRP_kUqQe2gRfUTM-kdFum4KU5CF-5WlDvx8WYyWRrCiI58D9G7ltUpd9ut4Khf1Ef3Ec7W-MbfI79YnHifq8PGxxhQ1avL3IP1SGWYiVb4pV6ElyploSd_Yf9CTH0SaXH82FKC_IIuLHAerVmBkB3dIakA_oKXamnNeKFIhjQaBrmUCM_uSmv_JoZFTM_9OhzSE1G9lJ2h6DYJtJvFJfkB0zTs5nS_9hNY1yTMZJeRars4mBirOtxDWSdekC6UbqCc2iQfa0C1MDtuBQ4shkLdJQ5dy64VHeDQvbg7kZIUgQCQ6Fu8qPXr6lgI76tIHstR3A7aXIRnDtOHM_y_yo2_ol7RuIGAwJLpOoS-sYjf6ZWOMJ4mdA4a9xdK6k6FnfxRLLW2h8ie6ITycZpBZN3bBKSY1d2NUw5OnZ0wz7CfiNtQ00GxSFQ-NZ7Wn5tbLH3XE2avVz411tKxunZiX8=w940-h714-no)
+**Illustration 1: First version of a possible Notation for the cards inside the app**
+
  
