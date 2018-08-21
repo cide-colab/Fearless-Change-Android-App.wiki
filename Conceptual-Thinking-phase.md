@@ -32,5 +32,18 @@ On the front of every card the title, a picture reflecting the pattern and the p
 
 The arrows on top of the cards should not be represented inside the app as arrows to switch the cards. It should symbolize the swiping gestures on the screen, which would be used for swiping through the cards. When the user swipes up or down the cards would change from front to backside or the other way. 
 
+## Wireframes for the app
+
+![Wireframes for the app](https://lh3.googleusercontent.com/oRBPvFL9gxVmvIOT_PnQmi97leEqL3gtti9vcOT5-djDHPf2Zc1bMJOhRvF-FYS0lxDxfYKP-z7KLOC-YjYgXewDQKnR84WhJktgT5o__2lRiw0LX_OqAc6qQgL4nIZXzjeQjQ6pJ4OKIB--KjuqdpR8DdVtkAsXWFKUQurYo_NfAwXSsP1LOrDtPBvVAyzjvvCFDe4n9lCO1Azyfciw8syqaHdP-juJ1FFIftOWSUdxD7iFG0J20nZbNpbzbvkzPFXhYKeOBMh-WXb646NpGDMdEfZebkO-T7t9TfqTmzEcyKCR4nJGs90jXIpPfUKw66FDtWB7NQV5bYQ0vRPpKT7sVyPQ0eQCEdt6cozNvjwuSP0UyfEh4kqP4PcQnuVsJhYkj2Iw5OLZAPTkLXSADjKf8Bqtd1-5TNiwHbmCr_TeUr__WqrszEAKu8zfyZpEqgbrbW4OflekWR4zBCBsuaOdpvgF3Hg2mad2817IeL_FlMTqi3ugvLtorZIt4yKLanZIGB9gvQ_lD3EXxEqe92tzrp0Fq36wrxwVNUaotYLhxXWfr0w21ApqsVo22g22w7JZlR1o_r7EEZ953CGPzUtUCdvvr9ziwFHou5Q=w805-h714-no)
+**Ilustration 3: Wireframe for the app**
+
+In the meeting of the project team at the 14th May of 2018 we discussed about possible navigation schemes inside the app by creating wireframes and linking them together. Another important aspect we wanted to clarify with the help of wireframes, was the positioning of features inside the app. 
+
+At the top left you can see the pop-up for card of the day that should open at the start of the app. When you click on the background behind the card you will see the overview of all cards, as it is already shown in the background while the popup of the card of the day is displayed. You can scroll down inside the overview of the cards to access all cards. At the bottom of the screen there is a bar from which you can access further features of the app. For example, your favorite cards, which you bookmarked while using the app. 
+
+A card can be marked as favorite by clicking on the button in the detailed view of the card. The detailed view of the card can be open from any screen that contains cards and will be presented as pop-up. Another button on the detailed view of the card is the personal notes button, which will direct you to a separate window where you can take personal notes for the card.
+
+The sections next to favorites inside the app was originally reserved for Strategies and Trouble-Shooting. This features where abandon during the design and implementation process of the app, because of that the wireframes of this features will not be described inside this documentation. 
+ 
 
  
