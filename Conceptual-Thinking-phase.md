@@ -1,4 +1,4 @@
-![Image 3](https://lh3.googleusercontent.com/U21CjuUEMkjEXlVQT7LEuSFSz65H1MPDIIlXshpkWXNtDIspKnSgkXeuwyI1ZBKi3hnOSOezUCr4CHRKycLomFQ21mN6l6PxMcmmr2EjziM1UM6n2B_bBRJPB9FHsALuSfvbvki8e6iC2IrOWeU6MxEanpxo1JXuL4qVsOMrXJBGHcnl8rTb8Dhe-j1Gn3D-98o_YuqK_TQK7V1vAoB_p7fnBiLhm9sPvHhf3ED_DL-VxlIl6yBgc7chZMjNE8rQpZks8eJxrWie6-miitsyEWFhmPdU4EekF_YP26jrK5m7b1SXBBe21RgbsCh4BCPTv8-LKAnIltKyDOhJ_nwqaSF5anFXX6Cp2mXlfRcnnHMamK6M8vBD4diZ4fpsYF5M2keJXItsHZponOB5xp-N4iAWrbYKP3GPAxByD6Dao5E4oL75nv-bvHn-cNWNbWllmaZq1A471HrP_0tKPsL-iAA0Ht7Vtxhg_5ESI-BcYaWVx5UwPiNowBGXgIv08eFKNLT5EOOjYyjxn3I1oeUpZbW4R5x_pnM57kZFrM_itMKxYHDaRXGt527VpWebPG6cyDPmIrtLIaNelMGzHjKNEqXG8ZjPGygbvs0SSKg=w371-h763-no)
+
 
 At the beginning of our project we started with a creative thinking phase. For that we discussed, that everyone should individually look for card apps currently available in the Play Store or App Store. After that we meet all together as a team and presented our findings of good and bad apps we found inside the store. 
 Here are some examples of apps every one of us liked:
@@ -7,3 +7,15 @@ Here are some examples of apps every one of us liked:
 3. https://play.google.com/store/apps/details?id=com.ionicframework.tarot371308
 
 With the help of this input and a first glance of the Fearless Change Patterns we collected posssible features for the app. We assembled the features with the help of post-it cards, which we arrenged on a board. In the next step we discussed the features we colleted and decided weather they were useful or not. At the end of this phase we arranged the cards on the board asigned to different development scopes. 
+
+![Feature Collection](https://lh3.googleusercontent.com/jKWr48x-CgmdhTToJ5BBKvje8uZrRTpLa3ptMas9m32wxyGVqZ4fQhiZAoifpy4XHVWSb0kVA8qeNQYPDRrsXvgQybY3vRO-fgw_Z5dxyVLNwxCuvUsS-54R0Ca0iilyjbfkiSMRBDpgE9AwmU6QsF8tHBBOM2Wv0uVAUeVcGSwvmw7DwJAQkammzBJsUQcQ4u5EBRaTDJEV43H8dAHLy-u7zqKH4PYjCD0uzgLbBtMU-hgjg5mie_1Kpidgk2q-w0NfwddmO0hYEfi-G6tVDC8nlFnrlvWNlI9tTveqUrf5Ny-NWLHGlMBxMmmamCCle8_dp2Ux0XscpenPeuJ0tBj-0vZGTdKEsXW7ULNGofzM7mruH__45O6VcVU9VsrU5ZpUyZuybXF2IWmL1ALNiTAZ2mKVw5muXGmc9bqZsE0GWL9qXSbhL8UWrjyCIwbVNwC-FdsIPG_L9S-cMh5hSNHto8598ZFLnWySm4g-K-c3WXp5XH0-W9MJic5LmBcxJ0rr-J1oDC0HAVOB0cSdPg3P_QyZzacqr1Wvh5TiLxy3DYfhZw1Vr_u5-Kg29Roz7ECNXc0hYKgBJSoIeOR0HDINkZiQkg-DlU7439w=w692-h763-no)
+
+### Collection of features for the app at the start of the project
+
+In the picture above you can see the features we thought about in the first step of the conceptual phase of the project.
+The features of the first increment will all be included in the final version of the app except from the Multilanguage support, because we did not get any data for further languages of the pattern cards. But multilanguage support can be easily added in another future development iteration. Even some features that were originally planed for the upcoming iterations were implemented for the final version of our app. 
+
+The tutorial that open at the first start of the app will also be implemented till the end of the project, because it is a very important feature that is necessary for the publishing of the app inside the Play Store. Also, the search functionality will be included in the final app version of this project, because it will increase the usability of the app massively. In addition, you can mark cards ass your personal favorites and add personal notes for every card inside the app. 
+
+In our first prototype of the app there was no Start-screen, because it seemed unnecessary for our app, since the first increment of our app should only be able to show all the cards. Due to the fact, that we implemented more features than originally stated at the beginning of the project, we also added the Start-screen to the final version of the app and it became the screen with the most information inside our app. The huge benefit of that is, that the user can access lots of features at the first sight of the app.
+ 
