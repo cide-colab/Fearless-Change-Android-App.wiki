@@ -26,9 +26,11 @@ In our first prototype of the app there was no Start-screen, because it seemed u
 **Illustration 2: First version of a possible Notation for the cards inside the app**
 
 In the second session for the project the group discussed about a possible structure for the cards inside the app. One of the main points, that leaded to the decision to create an individualized layout of for the pattern cards inside the app, was that we wanted to secure the cards could be changed afterwards and especially the design could be interchanged without creating new cards from scratch. 
+
 Another point was, that we did not want to store all the pattern cards as images inside the app. This approach would have used a lot of unnecessary storage in the smartphone. Also, the cards could not be scaled to fit the size of the screen. 
 On the front of every card the title, a picture reflecting the pattern and the problem statement should be shown. At the right bottom of the front a Favorite-icon should be shown. The backside of the card should contain the description and solution of the pattern card.   
- The arrows on top of the cards should not be represented inside the app as arrows to switch the cards. It should symbolize the swiping gestures on the screen, which would be used for swiping through the cards. When the user swipes up or down the cards would change from front to backside or the other way. 
+
+The arrows on top of the cards should not be represented inside the app as arrows to switch the cards. It should symbolize the swiping gestures on the screen, which would be used for swiping through the cards. When the user swipes up or down the cards would change from front to backside or the other way. 
 
 
  
