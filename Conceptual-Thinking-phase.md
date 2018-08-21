@@ -43,7 +43,8 @@ At the top left you can see the pop-up for card of the day that should open at t
 
 A card can be marked as favorite by clicking on the button in the detailed view of the card. The detailed view of the card can be open from any screen that contains cards and will be presented as pop-up. Another button on the detailed view of the card is the personal notes button, which will direct you to a separate window where you can take personal notes for the card.
 
-The sections next to favorites inside the app was originally reserved for Strategies and Trouble-Shooting. This features where abandon during the design and implementation process of the app, because of that the wireframes of this features will not be described inside this documentation. 
- 
+The feature of strategies was abandoned at an early stage of the design of the app and will no be explained furthermore. 
+The trouble shooting feature is explained in the following wiki page:
+
 
  
