@@ -1,3 +1,5 @@
+![Image 3](https://lh3.googleusercontent.com/U21CjuUEMkjEXlVQT7LEuSFSz65H1MPDIIlXshpkWXNtDIspKnSgkXeuwyI1ZBKi3hnOSOezUCr4CHRKycLomFQ21mN6l6PxMcmmr2EjziM1UM6n2B_bBRJPB9FHsALuSfvbvki8e6iC2IrOWeU6MxEanpxo1JXuL4qVsOMrXJBGHcnl8rTb8Dhe-j1Gn3D-98o_YuqK_TQK7V1vAoB_p7fnBiLhm9sPvHhf3ED_DL-VxlIl6yBgc7chZMjNE8rQpZks8eJxrWie6-miitsyEWFhmPdU4EekF_YP26jrK5m7b1SXBBe21RgbsCh4BCPTv8-LKAnIltKyDOhJ_nwqaSF5anFXX6Cp2mXlfRcnnHMamK6M8vBD4diZ4fpsYF5M2keJXItsHZponOB5xp-N4iAWrbYKP3GPAxByD6Dao5E4oL75nv-bvHn-cNWNbWllmaZq1A471HrP_0tKPsL-iAA0Ht7Vtxhg_5ESI-BcYaWVx5UwPiNowBGXgIv08eFKNLT5EOOjYyjxn3I1oeUpZbW4R5x_pnM57kZFrM_itMKxYHDaRXGt527VpWebPG6cyDPmIrtLIaNelMGzHjKNEqXG8ZjPGygbvs0SSKg=w371-h763-no)
+
 At the beginning of our project we started with a creative thinking phase. For that we discussed, that everyone should individually look for card apps currently available in the Play Store or App Store. After that we meet all together as a team and presented our findings of good and bad apps we found inside the store. 
 Here are some examples of apps every one of us liked:
 1. https://play.google.com/store/apps/details?id=nl.brainfuel.app
