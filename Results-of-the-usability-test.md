@@ -1,6 +1,17 @@
-# General Information
+# General information and reflection of the usability test
 
 The usability test was realized in the workspace of the TH Köln inside the Forum (Shopping Mall) in Gummersbach. This surrounding provided us the possibility to pick our candidates directly from the street, without any filtering or influence on them before the test. Therefore, we could get opinions from people that where different regarding important aspects for usability test. On the on hand the test persons where spread in age groups from 18-25, 26-40 and 40+. Also, our test persons represented both genders to make sure the app was appealing and clearing structured to both.
+
+In comparison with all other usability test that we did during our study, the Forum provided us to test our app with the help of real people and not students pretending to be a real-world user. We gather important insights that could be beneficial for the further development iterations of the app. The location of the workspace inside the Forum provides enough potential proband for usability and other test, that require possible future users. With the help of this surrounding we could gather much more realistic information that we could get when we would have done the usability test inside the laboratory of the TH. 
+
+A noticeable draw bag of the shopping mall as a surrounding for the usability test were the background noises, that sometimes mad it hard to explain the task or the app in general to the probands. Another important aspect that needs to be mentioned is the willingness of the people to take part in a usability test. Even though we had some rewards (candies) displayed only roughly every tenth person we asked agreed to do the usability test. So, some important advice to all the students planning to do the usability test in the Forum: 
+
+1.	Don´t give up and continue asking people.
+2.	Act in groups, which makes it easier to convince people.
+3.	Try to be polite and friendly form the first possible proband to the last.
+4.	Provide a reward for the participants (e.g. candies).
+5.	Make it clearly visible that there will be a reward for taking part.
+
 
 # Feedback from the probands 
 
