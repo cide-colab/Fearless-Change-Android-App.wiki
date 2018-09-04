@@ -39,6 +39,21 @@ Another point the proband mentioned was the fact, that the button to favor a car
 
 The fifth proband also did not notice the possibility of adding personal notes to a card, possible solutions to this issue are mentioned in the parts above. Another point the proband did not notice was the possibility to click on (swipe) the card in the detailed view. As mentioned before this issue can be addressed by adding a button for that to the card or by adding an overlay tutorial that demonstrated possible interactions with the card. 
 
+Test person 6:
+
+The last person of our usability test provided a very widespread feedback to our app. This can be explained by the fact, that this person was an IT-student from the campus. 
+
+The first thing the proband noticed was the dice we used for random cards. It displays a five but in the main menu there are only three different random cards. So, maybe we should change the symbol to a dice displaying a three. The next point was that he saw three cards in the general view of random cards but could not swipe from one card to another in the detailed view. 
+
+Another thing the proband mentioned was the alignment of the title of the card. He would expect it to be aligned with the vertical top of the screen or to be turned in a more obvious way. 
+
+The proband did not like the style of the personal notes of the app. He argued that a shadow would be beneficial to get the look and feel of a real post-it notes, which we were trying to create. 
+
+For every screen he would change the title to be aligned to the middle of the screen and we would abandon on the resizing of the title of the individual page while scrolling down in the screen. Another thing he mentioned was that he would add a border below the title of the screen, to emphasis the difference between the navigation scope and the interactive part of the screen. 
+
+Finally, the proband mentioned that when you open a card in detailed view while being in the overview menu you get a double back arrow, because you can still see the back arrow from the overview menu. This should be addressed by adding a blur effect over the background of the detailed view of the card.
+
+
 
 
 
