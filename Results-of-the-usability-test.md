@@ -10,7 +10,7 @@ The feedback we gathered from the first person was very comprehensively, maybe b
 
 First, the proband told that the notes on the cards were not realized during the usability test and suggested to emphasize on this feature by coloring the bar and adding an arrow to the top to make sure everyone understands the possibility to swipe up for notes.
 
-Also, the klick on (swipe) function in the detailed view of the cards was not clear to the proband. As a solution we could add a button with a circle arrow, to make sure everyone finds this function, or we add an overlay tutorial that explains every function of the app on the first start.
+Also, the click on (swipe) function in the detailed view of the cards was not clear to the proband. As a solution we could add a button with a circle arrow, to make sure everyone finds this function, or we add an overlay tutorial that explains every function of the app on the first start.
 
 The search function by keywords was not understandable for the test person due to the fact, that most expect a search that behaves like Google in every search menu. A help text or tutorial would be beneficial for the search functionality. Maybe the search should allow own search terms in the next implementation iteration of the app.
 
@@ -19,7 +19,7 @@ The search function by keywords was not understandable for the test person due t
 The second test person did not notice the swipe possibility of the app in the main menu. Therefore, important features of the app were not noticed at the beginning. This could be prevented by an overlay tutorial or a transparent arrow that is show while the main menu has not been scrolled. 
 Also, this person did not notice the possibility to add personal notes to the cards. In the opinion of the test person the notice sticker that indicates, that a card has a certain number of personal notes, should always be displayed in the detailed view of a card. Then you would have a small yellow sticker at the button and even though the value displayed would be 0 it would draw the attention to this bar and feature.
 
-The klick on (swiping) feature in the detailed view of the cards was not found by the test person as well. As mentioned before this could be addressed by a button or an overlay tutorial.
+The click on (swiping) feature in the detailed view of the cards was not found by the test person as well. As mentioned before this could be addressed by a button or an overlay tutorial.
 
 ## Test person 3:
 
@@ -35,9 +35,10 @@ On of the main problems this person faced was that the texts inside the app are 
 
 Another point the proband mentioned was the fact, that the button to favor a card is colored red, where as the button for favorites in the main menu is colored in blue. This resulted in some discussions inside the project team, because on the one hand you could argue that by coloring both button in the same way you get a straighter connection between the favor-button and the favorites-view in the main menu. On the other hand the both buttons do not have the same function and therefore maybe should not be colored in the same way.
 
-Test person 5:
+## Test person 5:
 
 The fifth proband also did not notice the possibility of adding personal notes to a card, possible solutions to this issue are mentioned in the parts above. Another point the proband did not notice was the possibility to click on (swipe) the card in the detailed view. As mentioned before this issue can be addressed by adding a button for that to the card or by adding an overlay tutorial that demonstrated possible interactions with the card. 
+
 
 
 
