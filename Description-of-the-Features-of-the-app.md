@@ -45,7 +45,7 @@ Each fearless change pattern is called a card. This is based on a paper flashcar
 The following features are applicable for the Cards:
 1.	Add to ‘Favorite’
 This feature allows users to have a collection of the most favorite cards in order to see or use them later. By clicking the heart button illustrated on the right-bottom of the card (Figure 2), it will be added to the ‘Favorites’ deck. The user can access the ‘Favorites’ deck from the home page under ‘Favorites’ button. 
-               Figure 2: Add to 'Favorites' Button
+                Figure 2: Add to 'Favorites' Button
 
 
 
@@ -71,17 +71,17 @@ This feature allows users to have a collection of the most favorite cards in ord
 For each card the user is able to add personal notes to it by swiping up the ‘Notes’ window which appears at the bottom of the screen (Figure 3.a). In the ‘Notes’ window as it illustrated in Figure 3.b , by clicking the plus button on the right-bottom of the screen the new note will be appeared in which the user can type ‘title’ and the personal notes related to the purposed card. The unwanted notes can be easily deleted by swiping out them on the screen.
 
    
-      Figure 3: 	a) Adding 'Notes' to a Card        		   b)'Notes' Window
+              Figure 3: 	a) Adding 'Notes' to a Card        		   b)'Notes' Window
 
 3.	Card of the Day
 On the daily basis, one card is randomly selected and shown as a ‘Card of the Day’ in the home page (Figure 4).
 
  
-             Figure 4: Card of the Day on the home page
+                   Figure 4: Card of the Day on the home page
 4.	Most Clicked Card
 The most viewed card is identified by the app. and illustrated on the home page. Figure 5 illustrates where the most clicked card appears on the home page. 
  
-         Figure 5: Most Clicked Card
+                   Figure 5: Most Clicked Card
 
 
 Decks
