@@ -13,17 +13,17 @@ Search
 Settings	
 
 **Table of Figures**
-Figure 1: The Front side and The Back side of the card	
-Figure 2: Add to 'Favorites' Button	
-Figure 3: a) Adding 'Notes' to a Card  b)'Notes' Window	
-Figure 4: Card of the Day on the home page	
-Figure 5: Most Clicked Card	
-Figure 6: The main Card Deck including all of the Fearless Change Patterns	
-Figure 7: Favorites Deck	
-Figure 8: Random Cards	
-Figure 9: Search Window	
-Figure 10: Search Function	
-Figure 11: Settings features	
+Figure 1: The Front side and The Back side of the card	                                                                    
+Figure 2: Add to 'Favorites' Button                                                                                         	
+Figure 3: a) Adding 'Notes' to a Card  b)'Notes' Window	                                                                    
+Figure 4: Card of the Day on the home page                                                                                  	
+Figure 5: Most Clicked Card                                                                                                 	
+Figure 6: The main Card Deck including all of the Fearless Change Patterns                                                  	
+Figure 7: Favorites Deck                                                                                                    	
+Figure 8: Random Cards                                                                                                      	
+Figure 9: Search Window	                                                                                                    
+Figure 10: Search Function                                                                                                  	
+Figure 11: Settings features                                                                                                	
 
 Cards
 Each fearless change pattern is called a card. This is based on a paper flashcard with a front side and a back side. Each card has the title of the pattern on both sides. Moreover, the front side includes visual sketch of the pattern and the abstract of it, while the back side shows the problem that may be solved by using the pattern and the solution. By default, the front side is shown on the screen and the user is able to view the back side by touching the card. Figure 1 illustrates a card as a sample.
