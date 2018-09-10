@@ -45,7 +45,7 @@ Each fearless change pattern is called a card. This is based on a paper flashcar
 The following features are applicable for the Cards:
 1.	Add to ‘Favorite’
 This feature allows users to have a collection of the most favorite cards in order to see or use them later. By clicking the heart button illustrated on the right-bottom of the card (Figure 2), it will be added to the ‘Favorites’ deck. The user can access the ‘Favorites’ deck from the home page under ‘Favorites’ button. 
-                Figure 2: Add to 'Favorites' Button
+               Figure 2: Add to 'Favorites' Button
 
 
 
@@ -92,12 +92,12 @@ The Main deck is a collection of all the Fearless Change patterns illustrating i
 
 
                    
-Figure 6: The main Card Deck including all of the Fearless Change Patterns
+       Figure 6: The main Card Deck including all of the Fearless Change Patterns
 
 2.	Favorites deck under ‘Favorites’ button
 The app allows the user to collect the favorite patterns in a separate deck by clicking heart button on the Cards. The ‘Favorite’ deck is accessible on the home page by clicking Favorites button   as illustrated in the.
                      
-Figure 7: Favorites Deck
+       Figure 7: Favorites Deck
 3.	Random Card deck
 It may be unpleasant for the user to scroll all 61 patterns which are appears in a pre-defined order, therefore, it is very probable that patterns which are placed at the bottom of the main deck is not viewed as much as the patterns on the top. For this reason, every time that the app is opened, three random cards from the main deck are shown in the home page as ‘Random Cards’. The user is able to refresh the random cards by clicking  , to have the new set. Figure 8 illustrates the ‘Random Cards’ on the home page of the app.
  
