@@ -13,16 +13,16 @@ Search
 Settings	
 
 **Table of Figures**
-Figure 1: The Front side and The Back side of the card	                                                                    
-Figure 2: Add to 'Favorites' Button                                                                                         	
+Figure 1: The Front side and The Back side of the card                                                             
+Figure 2: Add to 'Favorites' Button                                                                                        	
 Figure 3: a) Adding 'Notes' to a Card  b)'Notes' Window	                                                                    
 Figure 4: Card of the Day on the home page                                                                                  	
-Figure 5: Most Clicked Card                                                                                                 	
+Figure 5: Most Clicked Card                                                                                          	
 Figure 6: The main Card Deck including all of the Fearless Change Patterns                                                  	
-Figure 7: Favorites Deck                                                                                                    	
+Figure 7: Favorites Deck                                                                                                	
 Figure 8: Random Cards                                                                                                      	
-Figure 9: Search Window	                                                                                                    
-Figure 10: Search Function                                                                                                  	
+Figure 9: Search Window	                                                                                                   
+Figure 10: Search Function                                                                                                 	
 Figure 11: Settings features                                                                                                	
 
 Cards
@@ -94,11 +94,11 @@ It may be unpleasant for the user to scroll all 61 patterns which are appears in
 Search
 On the right-upper part of the home page there is ‘search’ icon. By clicking it, a ‘Search’ page opens where specific cards could be found by putting a pre-defined keyword into the field (Figure 9). 
                               
-Figure 9: Search Window
+        Figure 9: Search Window
 
 Once a word has been put into the field, a drop-down list of possible keywords is shown. After choosing a keyword from the list and clicking the search-button, this keyword appears as a search-block under the search-bar and the result of the search is shown below that. The user is able to add more keywords to the previous search by adding more search-blocks or discard previous keyword by swiping the search-block out. Figure 10 illustrates the search function.
       
-Figure 10: Search Function
+        Figure 10: Search Function
            
 Settings
 The settings are accessible by clicking   button on the home page. The ‘Settings’ window consists of two area for ‘User’ and ‘System’. In the ‘User’ area the user has three reset options: 
@@ -108,7 +108,7 @@ The settings are accessible by clicking   button on the home page. The ‘Settin
 In the ‘System’ area it is possible to reset the app to the factory settings. Figure 11 illustrates the settings features.
 
                               
-Figure 11: Settings features
+         Figure 11: Settings features
 
 
 
