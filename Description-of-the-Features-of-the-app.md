@@ -5,6 +5,7 @@ Table of Figures
 	
 Cards	
 ![](https://user-images.githubusercontent.com/38651800/45381133-be156e00-b604-11e8-92fb-344924bd8254.jpg)
+![](https://user-images.githubusercontent.com/38651800/45381825-b787f600-b606-11e8-9ea1-98edb6f11e7b.jpg)
 
 1.	Add to ‘Favorite’	
 2.	Add Notes	
