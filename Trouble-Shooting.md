@@ -11,7 +11,7 @@ During the development of the app and of features we discovered, that the featur
 First general Classification:
 
 1.	Personal Change (a short path for all the personal changes) Niclas
-2.	Change in a big organization Fatemeh
+2.	Change in a Corporation Fatemeh
 3.	Change in a small organization Prakhar
 4.	Changing an exciting process
 5.	Introducing a new process
@@ -54,4 +54,68 @@ First general Classification:
 **1.3.2. Be a more open-minded human being**
 
 1.3.2.1. Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
+
+# **2. CHANGE MANAGEMENT PROCESS in CORPORATIONS**
+
+In this part of trouble shooting, there is a suggested change management process in corporations consists of 9 phases (Prosci, 2018) in which a collection of helpful patterns of Fearless Change is provided for each phase.
+
+## **2.1. Readiness Assessments**
+
+### **2.1.1. Assess the scope of the change:**
+•	How big is this change?
+•	How many people are affected?
+•	Is it a gradual or radical change?
+
+### **2.1.2. Assess the readiness of the organization impacted by the change:**
+
+•	What is the value-system and background of the impacted groups?
+•	How much change is already going on?
+•	What type of resistance can be expected?
+
+**Patterns:** Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+
+## **2.2. Communication and Communication Planning**
+
+### **2.2.1. Three components of effective communication:**
+
+•	The audience
+•	What is communicated
+•	When it is communicated
+
+**Patterns:** Elevator Pitch, Wake-Up Call, Evolving Vision, Hometown Story,  e-Forum,  Personal Touch,  Brown Bag, Town Hall Meeting,  Do Food, Piggyback , Persistent PR, Connector, Corporate Angel, Corridor Politics, Dedicated Champion
+
+## **2.3. Sponsor Activities and Sponsor Roadmaps**
+
+•	Don’t confusing the sponsorship with support
+
+**Patterns:** Local Sponsor
+
+## **2.4. Change Management Training for Managers**
+
+**Patterns:** Whisper in the General’s Ear, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Innovator, Persistent PR, Personal Touch, Piggyback, Royal Audience, Trial Run
+
+## **2.5. Training Development and Delivery**
+
+**Patterns:** Group Identity, Guru on Your Side, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Innovator, Hometown Story, Involve Everyone, Persistent PR, Personal Touch, Piggyback, Trial Run
+
+## **2.6. Resistance Management**
+
+**Patterns:** Emotional Connection,  Hometown Story,  Imagine That,  Personal Touch,  Shoulder to Cry On,  Fear Less,  Ask for Help, Sincere Appreciation,  Involve Everyone, Group Identity, Hometown Story
+
+## **2.7. Employee Feedback and Corrective Action**
+
+**Patterns:** Mentor, Time for Reflection
+
+## **2.8. Recognizing Success and Reinforcing Change**
+
+**Patterns:** Small Successes, Sincere Appreciation, Smell of Success, Sustained Momentum
+ 
+## **2.9. After-Project Review**
+
+**Patterns:** Guru Review, Time for Reflection
+
+
+Reference:
+https://www.prosci.com/change-management/thought-leadership-library/change-management-process
+
 
