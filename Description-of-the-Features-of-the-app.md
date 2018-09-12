@@ -6,10 +6,10 @@
 **2. Cards	**
 
 
-**2.1. 	Add to ‘Favorite’	**
-**2.2.	Add Notes	**
-**2.3.	Card of the Day	**
-**2.4.	Most Clicked Card	**
+2.1. **2.1. 	Add to ‘Favorite’	**
+2.2. **2.2.	Add Notes	**
+2.3. **2.3.	Card of the Day	**
+2.4. **2.4.	Most Clicked Card	**
 
 **3. Decks	**
 
