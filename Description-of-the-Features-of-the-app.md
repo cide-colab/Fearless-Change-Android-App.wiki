@@ -114,9 +114,9 @@ Once a word has been put into the field, a drop-down list of possible keywords i
 # 5. Settings
 
 The settings are accessible by clicking ‘Settings’ button on the home page. The ‘Settings’ window consists of two area for ‘User’ and ‘System’. In the ‘User’ area the user has three reset options: 
-**1)	Reset most clicked card, **
-**2)	Reset Favorites, and **
-**3)	Reset all of your notes.** 
+* **1)	Reset most clicked card, **
+* **2)	Reset Favorites, and **
+* **3)	Reset all of your notes.** 
 In the ‘System’ area it is possible to reset the app to the factory settings. Figure 11 illustrates the settings features.
 
 ![figure11](https://user-images.githubusercontent.com/38651800/45420592-d760fd80-b68a-11e8-9c63-470f47292c6c.jpg)
