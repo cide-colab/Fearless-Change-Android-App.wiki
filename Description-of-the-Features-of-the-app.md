@@ -42,7 +42,7 @@ Each fearless change pattern is called a card. This is based on a paper flashcar
 
 ![figure1](https://user-images.githubusercontent.com/38651800/45420488-8f41db00-b68a-11e8-8125-165cd0fb898a.jpg)
 
-      Figure 1: The Front side and The Back side of the card
+         Figure 1: The Front side and The Back side of the card
 
 The following features are applicable for the Cards:
 ## **2.1.	Add to ‘Favorite’**
@@ -73,7 +73,7 @@ The most viewed card is identified by the app. and illustrated on the home page.
                    
           Figure 5: Most Clicked Card
 
-#** 3. Decks**
+# **3. Decks**
 
 A ‘Deck’ is a group of cards. You can find the same card in different decks. In each deck, user is able to click on a card and view all the other cards of the deck by swiping it to left/right to see the next/previous card.There are three card decks in the Fearless Change app.:
 ## **3.1.	Main deck under ‘Overview’ button**
