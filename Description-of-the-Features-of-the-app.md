@@ -57,20 +57,21 @@ For each card the user is able to add personal notes to it by swiping up the ‘
 
    ![figure3](https://user-images.githubusercontent.com/38651800/45420520-a2ed4180-b68a-11e8-806b-72d62e10f03a.jpg)
 
-              Figure 3: 	a) Adding 'Notes' to a Card        	    	           b)'Notes' Window
+              Figure 3: 	a) Adding 'Notes' to a Card        	    	b)'Notes' Window
 
 ## **2.3.	Card of the Day**
 On the daily basis, one card is randomly selected and shown as a ‘Card of the Day’ in the home page (Figure 4).
 
  ![figure4](https://user-images.githubusercontent.com/38651800/45420521-a2ed4180-b68a-11e8-8d4c-2eadf71e2c65.jpg)
                    
-Figure 4: Card of the Day on the home page
+ Figure 4: Card of the Day on the home page
+
 ## **2.4.	Most Clicked Card**
 The most viewed card is identified by the app. and illustrated on the home page. Figure 5 illustrates where the most clicked card appears on the home page. 
 
  ![figure5](https://user-images.githubusercontent.com/38651800/45420522-a2ed4180-b68a-11e8-8e2d-ca40160a40eb.jpg)
                    
-Figure 5: Most Clicked Card
+ Figure 5: Most Clicked Card
 
 #** 3. Decks**
 
@@ -80,35 +81,35 @@ The Main deck is a collection of all the Fearless Change patterns illustrating i
 
 ![figure6](https://user-images.githubusercontent.com/38651800/45420524-a2ed4180-b68a-11e8-8dca-5949e7b8b14f.jpg)                   
        
-Figure 6: The main Card Deck including all of the Fearless Change Patterns
+ Figure 6: The main Card Deck including all of the Fearless Change Patterns
 
 ## **3.2.	Favorites deck under ‘Favorites’ button**
 The app allows the user to collect the favorite patterns in a separate deck by clicking heart button on the Cards. The ‘Favorite’ deck is accessible on the home page by clicking ‘Favorites’ button as illustrated in the.
 
-       ![figure7](https://user-images.githubusercontent.com/38651800/45420525-a385d800-b68a-11e8-9a7d-3643cac4d26f.jpg)              
+      ![figure7](https://user-images.githubusercontent.com/38651800/45420525-a385d800-b68a-11e8-9a7d-3643cac4d26f.jpg)              
        
-Figure 7: Favorites Deck
+ Figure 7: Favorites Deck
 
 ## **3.3.	Random Card deck**
 It may be unpleasant for the user to scroll all 61 patterns which are appears in a pre-defined order, therefore, it is very probable that patterns which are placed at the bottom of the main deck is not viewed as much as the patterns on the top. For this reason, every time that the app is opened, three random cards from the main deck are shown in the home page as ‘Random Cards’. The user is able to refresh the random cards by clicking ‘Refresh’ button, to have the new set. Figure 8 illustrates the ‘Random Cards’ on the home page of the app.
 
  ![figure8](https://user-images.githubusercontent.com/38651800/45420526-a385d800-b68a-11e8-80ae-4accadc90f81.jpg)
          
-Figure 8: Random Cards
+ Figure 8: Random Cards
 
 # 4. Search
 
 On the right-upper part of the home page there is ‘search’ icon. By clicking it, a ‘Search’ page opens where specific cards could be found by putting a pre-defined keyword into the field (Figure 9). 
 
-        ![figure9](https://user-images.githubusercontent.com/38651800/45420530-a385d800-b68a-11e8-856c-8cf0d5760424.jpg)                      
+ ![figure9](https://user-images.githubusercontent.com/38651800/45420530-a385d800-b68a-11e8-856c-8cf0d5760424.jpg)                     
         
-Figure 9: Search Window
+ Figure 9: Search Window
 
 Once a word has been put into the field, a drop-down list of possible keywords is shown. After choosing a keyword from the list and clicking the search-button, this keyword appears as a search-block under the search-bar and the result of the search is shown below that. The user is able to add more keywords to the previous search by adding more search-blocks or discard previous keyword by swiping the search-block out. Figure 10 illustrates the search function.
       
-        ![figure10](https://user-images.githubusercontent.com/38651800/45420531-a41e6e80-b68a-11e8-907e-d5309b204c87.jpg)
+  ![figure10](https://user-images.githubusercontent.com/38651800/45420531-a41e6e80-b68a-11e8-907e-d5309b204c87.jpg) 
         
-Figure 10: Search Function
+ Figure 10: Search Function
           
 # 5. Settings
 
@@ -118,9 +119,8 @@ The settings are accessible by clicking ‘Settings’ button on the home page. 
 **3)	Reset all of your notes.** 
 In the ‘System’ area it is possible to reset the app to the factory settings. Figure 11 illustrates the settings features.
 
-         ![figure11](https://user-images.githubusercontent.com/38651800/45420592-d760fd80-b68a-11e8-9c63-470f47292c6c.jpg)                     
-         
-Figure 11: Settings features
+    ![figure11](https://user-images.githubusercontent.com/38651800/45420592-d760fd80-b68a-11e8-9c63-470f47292c6c.jpg)                 
+ Figure 11: Settings features
 
 
 
