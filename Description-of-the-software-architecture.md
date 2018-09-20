@@ -21,5 +21,5 @@ Describing architecture of each component:
 Used Patterns:
 * Viewmodel
 
-Datebase Description:
+Database Description:
 * Insert ER-Model
