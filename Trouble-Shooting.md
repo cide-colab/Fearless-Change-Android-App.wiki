@@ -121,32 +121,32 @@ In this part of trouble shooting, there is a suggested change management process
 ### •	Shifts to workflows, information pathways, resource allocation, and production systems
 ### •	Change of knowledge asset
 
-## Transitional change/incremental change
-### •	Structural change
-### •	corporate restructures
-### 	change of hierarchy
-### 	introduction of a small team
+# Transitional change/incremental change
+## •Structural change
+### •corporate restructures
+ change of hierarchy
+ introduction of a small team
 ### •	mergers
 ### •	acquisitions
 ### •	Demerger
 ### •	downsizing
-### •	creating new products or services
-### •	implementing new technology.
-### •	People 
+## •creating new products or services
+## •implementing new technology.
+## •People 
 ### •	Employee turnover
 ### •	Employee layoff
 ### •	Training
 ### •	Individual changes
-### •	culture change
+##  •culture change
 ### •	change in policies
 ### •	cultural integration
 
-## Transformational/Radical change
-### •	implementing major strategic and cultural changes
-### •	adopting radically different technologies
-### •	making significant operating changes to meet new supply and demand
+#  Transformational/Radical change
+## •	implementing major strategic and cultural changes
+## •	adopting radically different technologies
+## •	making significant operating changes to meet new supply and demand
 ### o	Relocation
-### •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
+## •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
 # REMEDIAL/unplanned CHANGE
 Occurs in reaction to a problem, threat or challenge faced by an organization. 
 
