@@ -6,7 +6,7 @@ Used Frameworks:
 * Room
 
 Layer Architecture:
-* Insert Picture of different used Layers in general ("Big picture")
+* Insert Picture of different used Layers in general ("Big picture") Views -> Fragments -> Activites -> ViewModel -> Repository -> Dao -> Database
 
 Describing architecture of each component:
 * Dashboard
