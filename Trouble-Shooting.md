@@ -116,40 +116,35 @@ In this part of trouble shooting, there is a suggested change management process
 
 # 3. Change in small organization
  ## 3.1 Developmental change
-### ** 3.1.1 Process change**
+### 3.1.1 Process change
 ###  3.1.1.1•process enhancements
-**•	refocusing marketing strategies and advertising processes.**
-**•	Shifts to workflows, information pathways, resource allocation, and production systems**
-**•	Change of knowledge asset**
+### Change of knowledge asset
 
-# Transitional change/incremental change
-## •Structural change
-•corporate restructures
- change of hierarchy
- introduction of a small team
-### •	mergers
-### •	acquisitions
-### •	Demerger
-### •	downsizing
-## •creating new products or services
-## •implementing new technology.
-## •People 
-### •	Employee turnover
-### •	Employee layoff
-### •	Training
-### •	Individual changes
-##  •culture change
-### •	change in policies
-### •	cultural integration
+## Transitional change/incremental change
+### •Structural change
+**•corporate restructures**
+**•	mergers**
+**•	acquisitions**
+**•	Demerger**
+**•	downsizing**
+### •creating new products or services
+### •implementing new technology.
+### •People 
+**•	Employee turnover**
+**•	Employee layoff**
+**•	Training**
+**•	Individual changes**
+###  •culture change
+**•	change in policies**
+**•	cultural integration**
 
-#  Transformational/Radical change
-## •	implementing major strategic and cultural changes
-## •	adopting radically different technologies
-## •	making significant operating changes to meet new supply and demand
-### o	Relocation
-## •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
+## Transformational/Radical change
+### •	implementing major strategic and cultural changes
+### •	adopting radically different technologies
+### •	making significant operating changes to meet new supply and demand
+### •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
 
-# **REMEDIAL/unplanned CHANGE**
+## REMEDIAL/unplanned CHANGE
 Occurs in reaction to a problem, threat or challenge faced by an organization. 
 
 
