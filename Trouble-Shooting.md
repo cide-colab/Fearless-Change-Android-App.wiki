@@ -122,8 +122,8 @@ In this part of trouble shooting, there is a suggested change management process
 **•	Shifts to workflows, information pathways, resource allocation, and production systems**
 **•	Change of knowledge asset**
 
-## Transitional change/incremental change
-### **### •Structural change**
+# Transitional change/incremental change
+## •Structural change
 •corporate restructures
  change of hierarchy
  introduction of a small team
@@ -148,7 +148,8 @@ In this part of trouble shooting, there is a suggested change management process
 ## •	making significant operating changes to meet new supply and demand
 ### o	Relocation
 ## •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
-# REMEDIAL/unplanned CHANGE
+
+# **REMEDIAL/unplanned CHANGE**
 Occurs in reaction to a problem, threat or challenge faced by an organization. 
 
 
