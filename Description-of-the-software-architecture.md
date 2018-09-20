@@ -2,11 +2,8 @@ Programming Language:
 * Kotlin
 
 Used Frameworks:
-* Android SDK
+* Android SDK, API-Level 27
 * Room
-
-API-Level:
-* 27
 
 Layer Architecture:
 * Insert Picture of different used Layers in general ("Big picture")
