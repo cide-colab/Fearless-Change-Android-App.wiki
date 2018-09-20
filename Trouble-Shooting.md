@@ -116,7 +116,7 @@ In this part of trouble shooting, there is a suggested change management process
 
 # 3. Change in small organization
  ## 3.1 Developmental change
-**### 3.1.1 Process change**
+### ** 3.1.1 Process change**
 ###  3.1.1.1•process enhancements
 **•	refocusing marketing strategies and advertising processes.**
 **•	Shifts to workflows, information pathways, resource allocation, and production systems**
