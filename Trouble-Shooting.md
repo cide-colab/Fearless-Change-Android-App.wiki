@@ -114,9 +114,10 @@ In this part of trouble shooting, there is a suggested change management process
 
 **Patterns:** Guru Review, Time for Reflection
 
-# Developmental change
-## Process change
-### •process enhancements
+# 3. change in small organization
+**## ## # Developmental change**
+## ## ## ## ## ### ## Process change
+** •process enhancements**
 ### •	refocusing marketing strategies and advertising processes.
 ### •	Shifts to workflows, information pathways, resource allocation, and production systems
 ### •	Change of knowledge asset
