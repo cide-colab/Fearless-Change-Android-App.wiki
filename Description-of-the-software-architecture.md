@@ -11,7 +11,7 @@ API-Level:
 Layer Architecture:
 * Insert Picture of different used Layers in general ("Big picture")
 
-Describing each component:
+Describing architecture of each component:
 * Dashboard
 * Notes
 * CardDetail
