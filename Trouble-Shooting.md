@@ -132,27 +132,27 @@ In this part of trouble shooting, there is a suggested change management process
 3. **acquisitions**
 * Patterns: 
 4. **Demerger**
-Patterns:
+* Patterns:
 5. **downsizing**
-Patterns: 
+* Patterns: 
 ### 3.2.2 creating new products or services
      Patterns: 
 ### 3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
-* **3.2.4.1 Employee turnover**
-          Patterns: 
-* **3.2.4.2 Employee layoff**
-          Patterns: 
-* **3.2.4.3 Training**
-Patterns: 
-* **3.2.4.4 Individual changes**
-          Patterns: 
+1. ** Employee turnover**
+          * Patterns: 
+2. ** Employee layoff**
+         *  Patterns: 
+ 3. ** Training**
+* Patterns: 
+4. **3.2.4.4 Individual changes**
+          * Patterns: 
 ###       3.2.5 culture change
-* **3.2.5.1 change in policies**
-          Patterns: 
-* **3.2.5.2 cultural integration**
-Patterns: 
+1. **3.2.5.1 change in policies**
+        * Patterns: 
+2. **3.2.5.2 cultural integration**
+* Patterns: 
 
 ## 3.3 Transformational/Radical change
 ### 3.3.1	implementing major strategic and cultural changes
