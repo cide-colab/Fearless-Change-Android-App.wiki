@@ -1,4 +1,4 @@
-
+1. 
 At the beginning of the project we did a conceptual meeting with the whole team to gather ideas for possible features of the app. One of the features we thought about was a Trouble Shooting for patterns. With the help of this feature it should be possible to find certain cards, which would help to solve a problem the user discovered in his change initiative. The user would have to give certain information about the change he is involved in and would receive a set of cards helpful for this kind of change situation. This approach was derived from the Trouble Shooting feature of Microsoft Windows. It should be a step by step assistant that asks you to give information, starting very general and drilling down into detail with every further question.
  
 The conceptual team did put some effort in creating possible paths for this feature but struggled to gain any results, that would have been beneficial for the user of the app. In the following section the findings of the conceptual team regarding the Trouble Shooting for patterns are displayed.
@@ -16,7 +16,7 @@ First general Classification:
 4.	Changing an exciting process
 5.	Introducing a new process
  
-# **Personal Change**
+1. # **Personal Change**
 
 ## 1. Change yourself 
 
@@ -114,27 +114,27 @@ In this part of trouble shooting, there is a suggested change management process
 
 **Patterns:** Guru Review, Time for Reflection
 
- # 3. Change in small organization
+ #  Change in small organization
  ## 3.1 Developmental change
-     ### 3.1.1 Process change
+ ### 3.1.1 Process change
      Patterns: 
-     ###   3.1.2 process enhancements
+ ###   3.1.2 process enhancements
      Patterns: 
-     ###  3.1.3 Change of knowledge asset
+ ###  3.1.3 Change of knowledge asset
      Patterns: 
 
 ## 3.2 Transitional change/incremental change
-         ### 3.2.1 Structural change
-          **3.2.1.1 corporate restructures**
-          Patterns: 
-          **3.2.1.2 mergers**
-          Patterns: 
-          **3.2.1.3 acquisitions**
-          Patterns: 
-          **3.2.1.4 Demerger**
-          Patterns: 
-          **3.2.1.5 downsizing**
-          Patterns: 
+ ### 3.2.1 Structural change
+     **3.2.1.1 corporate restructures**
+       Patterns: 
+       **3.2.1.2 mergers**
+       Patterns: 
+       **3.2.1.3 acquisitions**
+        Patterns: 
+        **3.2.1.4 Demerger**
+        Patterns: 
+        **3.2.1.5 downsizing**
+        Patterns: 
      ### 3.2.2 creating new products or services
      Patterns: 
      ### 3.2.3 implementing new technology.
