@@ -125,10 +125,10 @@ In this part of trouble shooting, there is a suggested change management process
 
 ## 3.2 Transitional change/incremental change
 ### 3.2.1 Structural change
-** 3.2.1.1 corporate restructures**
-       Patterns: 
-** 3.2.1.2 mergers**
-       Patterns: 
+**3.2.1.1 corporate restructures**
+Patterns: 
+**3.2.1.2 mergers**
+Patterns: 
 **3.2.1.3 acquisitions**
         Patterns: 
 **3.2.1.4 Demerger**
