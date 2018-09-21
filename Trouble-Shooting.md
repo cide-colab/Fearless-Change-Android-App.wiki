@@ -141,9 +141,9 @@ In this part of trouble shooting, there is a suggested change management process
      Patterns: 
 ###      3.2.4 People 
 1. ** Employee turnover**
-          * Patterns: 
+* Patterns: 
 2. ** Employee layoff**
-         *  Patterns: 
+*  Patterns: 
  3. ** Training**
 * Patterns: 
 4. **3.2.4.4 Individual changes**
