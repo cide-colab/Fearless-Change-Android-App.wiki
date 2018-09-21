@@ -140,14 +140,14 @@ In this part of trouble shooting, there is a suggested change management process
 ### 3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
-1. ** Employee turnover**
+1. **Employee turnover**
 * Patterns: 
-2. ** Employee layoff**
+2. **Employee layoff**
 *  Patterns: 
- 3. ** Training**
+ 3.**Training**
 * Patterns: 
 4. **3.2.4.4 Individual changes**
-          * Patterns: 
+* Patterns: 
 ###       3.2.5 culture change
 1. **3.2.5.1 change in policies**
         * Patterns: 
