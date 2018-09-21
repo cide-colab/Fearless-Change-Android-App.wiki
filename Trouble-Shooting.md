@@ -16,7 +16,7 @@ First general Classification:
 4.	Changing an exciting process
 5.	Introducing a new process
  
-1. # **Personal Change**
+# **Personal Change**
 
 ## 1. Change yourself 
 
@@ -140,7 +140,7 @@ In this part of trouble shooting, there is a suggested change management process
 ### 3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
-** 3.2.4.1 Employee turnover**
+**3.2.4.1 Employee turnover**
           Patterns: 
 ** 3.2.4.2 Employee layoff**
           Patterns: 
