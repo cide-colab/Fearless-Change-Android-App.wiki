@@ -155,13 +155,13 @@ In this part of trouble shooting, there is a suggested change management process
          Patterns: 
 
 ## 3.3 Transformational/Radical change
-### •	implementing major strategic and cultural changes
+### 3.3.1	implementing major strategic and cultural changes
      Patterns: 
-### •	adopting radically different technologies
+### 3.3.2	adopting radically different technologies
      Patterns: 
-### •	making significant operating changes to meet new supply and demand
+### 3.3.3       making significant operating changes to meet new supply and demand
      Patterns: 
-### •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
+### 3.3.4 reforming product and service to meet unexpected competition and dramatic reductions in revenue.
      Patterns: 
 
 ## 3.4 REMEDIAL/unplanned CHANGE
