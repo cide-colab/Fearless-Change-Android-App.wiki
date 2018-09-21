@@ -121,7 +121,7 @@ In this part of trouble shooting, there is a suggested change management process
  ###   3.1.2 process enhancements
 **Patterns:**
 ###    3.1.3 Change of knowledge asset
-**Patterns:** 
+**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 
 ## 3.2 Transitional change/incremental change
 ### 3.2.1 Structural change
@@ -136,9 +136,9 @@ In this part of trouble shooting, there is a suggested change management process
 5. **downsizing**
 * Patterns: 
 ### 3.2.2 creating new products or services
-**Patterns:**
+**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 ### 3.2.3 implementing new technology.
-**Patterns:**
+**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 ###      3.2.4 People 
 1. **Employee turnover**
 * Patterns: 
@@ -147,7 +147,7 @@ In this part of trouble shooting, there is a suggested change management process
 3. **Training**
 * Patterns: 
 4. **3.2.4.4 Individual changes**
-* Patterns: 
+* Patterns: same as section one. refer to section one
 ###       3.2.5 culture change
 1. **change in policies**
 * Patterns: 
@@ -160,7 +160,7 @@ In this part of trouble shooting, there is a suggested change management process
 ### 3.3.2	adopting radically different technologies
 **Patterns:**
 ### 3.3.3       making significant operating changes to meet new supply and demand
-**Patterns:**
+**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection
 ### 3.3.4 reforming product and service to meet unexpected competition and dramatic reductions in revenue.
 **Patterns:**
 
