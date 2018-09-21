@@ -130,9 +130,9 @@ Patterns:
 **3.2.1.2 mergers**
 Patterns: 
 **3.2.1.3 acquisitions**
-        Patterns: 
+Patterns: 
 **3.2.1.4 Demerger**
-        Patterns: 
+Patterns: 
 ** 3.2.1.5 downsizing**
         Patterns: 
 ### 3.2.2 creating new products or services
