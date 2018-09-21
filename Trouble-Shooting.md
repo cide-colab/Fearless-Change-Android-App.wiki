@@ -124,7 +124,7 @@ In this part of trouble shooting, there is a suggested change management process
      Patterns: 
 
 ## 3.2 Transitional change/incremental change
- ### 3.2.1 Structural change
+###     3.2.1 Structural change
      **3.2.1.1 corporate restructures**
        Patterns: 
        **3.2.1.2 mergers**
@@ -133,11 +133,11 @@ In this part of trouble shooting, there is a suggested change management process
         Patterns: 
         **3.2.1.4 Demerger**
         Patterns: 
-        **3.2.1.5 downsizing**
+**        3.2.1.5 downsizing**
         Patterns: 
      ### 3.2.2 creating new products or services
      Patterns: 
-     ### 3.2.3 implementing new technology.
+###      3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
           **3.2.4.1 Employee turnover**
