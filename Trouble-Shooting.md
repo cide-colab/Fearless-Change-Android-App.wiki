@@ -117,7 +117,7 @@ In this part of trouble shooting, there is a suggested change management process
 #   Change in small organization
 ##   3.1 Developmental change
 ###    3.1.1 Process change
-     Patterns: 
+Patterns: 
  ###   3.1.2 process enhancements
      Patterns: 
 ###    3.1.3 Change of knowledge asset
