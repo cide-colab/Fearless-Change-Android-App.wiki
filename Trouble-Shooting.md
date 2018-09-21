@@ -116,36 +116,56 @@ In this part of trouble shooting, there is a suggested change management process
 
 # 3. Change in small organization
  ## 3.1 Developmental change
-### 3.1.1 Process change
-###  3.1.1.1•process enhancements
-### Change of knowledge asset
+     ### 3.1.1 Process change
+     Patterns: 
+     ###  3.1.2 process enhancements
+     Patterns: 
+     ### 3.1.3 Change of knowledge asset
+     Patterns: 
 
-## Transitional change/incremental change
-### •Structural change
-**•corporate restructures**
-**•	mergers**
-**•	acquisitions**
-**•	Demerger**
-**•	downsizing**
-### •creating new products or services
-### •implementing new technology.
-### •People 
-**•	Employee turnover**
-**•	Employee layoff**
-**•	Training**
-**•	Individual changes**
-###  •culture change
-**•	change in policies**
-**•	cultural integration**
+## 3.2 Transitional change/incremental change
+     ### 3.2.1 Structural change
+          **3.2.1.1 corporate restructures**
+            Patterns: 
+          **3.2.1.2 mergers**
+          Patterns: 
+          **3.2.1.3 acquisitions**
+          Patterns: 
+          **3.2.1.4 Demerger**
+          Patterns: 
+          **3.2.1.5 downsizing**
+          Patterns: 
+     ### 3.2.2 creating new products or services
+     Patterns: 
+     ### 3.2.3 implementing new technology.
+     Patterns: 
+     ### 3.2.4 People 
+          **3.2.4.1 Employee turnover**
+          Patterns: 
+          **3.2.4.2 Employee layoff**
+          Patterns: 
+          **3.2.4.3 Training**
+          Patterns: 
+          **3.2.4.4 Individual changes**
+          Patterns: 
+     ###  3.2.5 culture change
+         **3.2.5.1 change in policies**
+         Patterns: 
+         **3.2.5.2 cultural integration**
+         Patterns: 
 
-## Transformational/Radical change
-### •	implementing major strategic and cultural changes
-### •	adopting radically different technologies
-### •	making significant operating changes to meet new supply and demand
-### •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
+## 3.3 Transformational/Radical change
+     ### •	implementing major strategic and cultural changes
+     Patterns: 
+     ### •	adopting radically different technologies
+     Patterns: 
+     ### •	making significant operating changes to meet new supply and demand
+     Patterns: 
+     ### •	reforming product and service to meet unexpected competition and dramatic reductions in revenue.
+     Patterns: 
 
-## REMEDIAL/unplanned CHANGE
-Occurs in reaction to a problem, threat or challenge faced by an organization. 
+## 3.4 REMEDIAL/unplanned CHANGE
+Patterns: 
 
 
 
