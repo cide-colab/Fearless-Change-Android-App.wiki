@@ -127,13 +127,13 @@ In this part of trouble shooting, there is a suggested change management process
 ### 3.2.1 Structural change
  1. **corporate restructures**
 *  Patterns: 
-2. ** mergers**
+2. **mergers**
 * Patterns: 
 3. **3.2.1.3 acquisitions**
 * Patterns: 
-* **3.2.1.4 Demerger**
+4.**3.2.1.4 Demerger**
 Patterns:
-* **3.2.1.5 downsizing**
+5.**3.2.1.5 downsizing**
 Patterns: 
 ### 3.2.2 creating new products or services
      Patterns: 
