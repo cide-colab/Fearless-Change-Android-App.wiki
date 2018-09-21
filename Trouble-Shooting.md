@@ -174,10 +174,10 @@ In this part of trouble shooting, there is a suggested change management process
 **Patterns:**  concrete action plan, future commitment, imagine that, wake-up call, myth buster, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less, guru on your side, guru review, hometown story, involve everyone, the right time, shoulder to cry on, involve everyone, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side
 
 # changing an exciting process
-* patterns: concrete action plan, future commitment, imagine that, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less,  involve everyone, the right time, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side,  Hometown Story,  Fear Less, Ask for Help, mentor, easier path, smell of success, innovator, sustained momentum
+**patterns:** concrete action plan, future commitment, imagine that, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less,  involve everyone, the right time, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side,  Hometown Story,  Fear Less, Ask for Help, mentor, easier path, smell of success, innovator, sustained momentum
 
 # Introducing a new  process
-* patterns:  Easier Path,  Small Success, Time for Reflection,   Evolving Vision,  Ask for Help, Next Steps, concrete action plan, future commitment, imagine that,  myth buster,  big jolt, champion skeptic, guru review, involve everyone, the right time, whisper in the general's ear, Fear Less,  concrete action plan, mentor, guru on your side, bridge builder, study group, tailor made
+**patterns:**  Easier Path,  Small Success, Time for Reflection,   Evolving Vision,  Ask for Help, Next Steps, concrete action plan, future commitment, imagine that,  myth buster,  big jolt, champion skeptic, guru review, involve everyone, the right time, whisper in the general's ear, Fear Less,  concrete action plan, mentor, guru on your side, bridge builder, study group, tailor made
 
 
 Reference:
