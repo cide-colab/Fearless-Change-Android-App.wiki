@@ -123,35 +123,35 @@ In this part of trouble shooting, there is a suggested change management process
 ###    3.1.3 Change of knowledge asset
      Patterns: 
 
-##   3.2 Transitional change/incremental change
-###     3.2.1 Structural change
-**       3.2.1.1 corporate restructures**
+## 3.2 Transitional change/incremental change
+### 3.2.1 Structural change
+** 3.2.1.1 corporate restructures**
        Patterns: 
-**       3.2.1.2 mergers**
+** 3.2.1.2 mergers**
        Patterns: 
-**       3.2.1.3 acquisitions**
+**3.2.1.3 acquisitions**
         Patterns: 
-**       3.2.1.4 Demerger**
+**3.2.1.4 Demerger**
         Patterns: 
-**        3.2.1.5 downsizing**
+** 3.2.1.5 downsizing**
         Patterns: 
-###       3.2.2 creating new products or services
+### 3.2.2 creating new products or services
      Patterns: 
-###      3.2.3 implementing new technology.
+### 3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
-**        3.2.4.1 Employee turnover**
+** 3.2.4.1 Employee turnover**
           Patterns: 
-**        3.2.4.2 Employee layoff**
+** 3.2.4.2 Employee layoff**
           Patterns: 
-**        3.2.4.3 Training**
+** 3.2.4.3 Training**
           Patterns: 
-**        3.2.4.4 Individual changes**
+** 3.2.4.4 Individual changes**
           Patterns: 
 ###       3.2.5 culture change
-**        3.2.5.1 change in policies**
+** 3.2.5.1 change in policies**
           Patterns: 
-**        3.2.5.2 cultural integration**
+** 3.2.5.2 cultural integration**
           Patterns: 
 
 ## 3.3 Transformational/Radical change
