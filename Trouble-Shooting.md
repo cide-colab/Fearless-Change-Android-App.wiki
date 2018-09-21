@@ -119,7 +119,7 @@ In this part of trouble shooting, there is a suggested change management process
 ###    3.1.1 Process change
 **Patterns:** 
  ###   3.1.2 process enhancements
-**Patterns: **
+**Patterns:**
 ###    3.1.3 Change of knowledge asset
 **Patterns:** 
 
