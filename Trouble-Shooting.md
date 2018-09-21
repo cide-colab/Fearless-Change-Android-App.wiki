@@ -10,9 +10,9 @@ During the development of the app and of features we discovered, that the featur
 
 First general Classification:
 
-1.	Personal Change (a short path for all the personal changes) Niclas
-2.	Change in a Corporation Fatemeh
-3.	Change in a small organization Prakhar
+1.	Personal Change (a short path for all the personal changes)
+2.	Change in a Corporation
+3.	Change in a small organization
 4.	Changing an exciting process
 5.	Introducing a new process
  
@@ -117,51 +117,67 @@ In this part of trouble shooting, there is a suggested change management process
 #   Change in small organization
 ##   3.1 Developmental change
 ###    3.1.1 Process change
-**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection, Accentuate the positive,  Evolving Vision,  Ask for Help, Next Steps, Shoulder to Cry On, S
+**Patterns:**  Easier Path,  Small Success, Time for Reflection,   Evolving Vision,  Ask for Help, Next Steps, concrete action plan, future commitment, imagine that,  myth buster,  big jolt, champion skeptic, guru review, involve everyone, the right time, whisper in the general's ear, Fear Less,  concrete action plan, mentor, guru on your side, bridge builder, study group, tailor made
+
+
  ###   3.1.2 process enhancements
-**Patterns:**
+**Patterns:** concrete action plan, future commitment, imagine that, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less,  involve everyone, the right time, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side,  Hometown Story,  Fear Less, Ask for Help, mentor, easier path, smell of success, innovator, sustained momentum
+
+
 ###    3.1.3 Change of knowledge asset
-**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
+**Patterns:**  Concrete Action Plan,  Ask for Help, Baby Steps, Just Do It, , Small Successes, future commitment, imagine that,  big jolt, champion skeptic, corporate angel, fear less, guru on your side, guru review,  ask for help,  whisper in the general's ear, mentor, trial run, early adopter, local sponsor, early majority, bridge builder, easier path, elevator pitch,big jolt
+
 
 ## 3.2 Transitional change/incremental change
 ### 3.2.1 Structural change
  1. **corporate restructures**
-*  Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+*  Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector,  Corridor Politics, wake-up call, myth buster, accentuate the positive, fear less, involve everyone, the right time, shoulder to cry on,  personal touch, ask for help, Sincere Appreciation, Group Identity, bridge builder
+
+
 2. **mergers**
-* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel,  involve everyone, personal touch,  wake-up call, myth buster, accentuate the positive, big jolt, the right time, shoulder to cry on,  ask for help, Sincere Appreciation,  Group Identity,  mentor.
+
 
 ### 3.2.2 creating new products or services
-**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
+**Patterns:**  Concrete Action Plan, Small Successes, smell of success,  dedicated champion,  future commitment, imagine that, fear less, guru on your side, guru review, hometown story, involve everyone, the right time,  whisper in the general's ear, mentor, trial run, elevator pitch, evolving vision, persistent PR, corridor politics
+
+
 ### 3.2.3 implementing new technology.
-**Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
+**Patterns:**  Concrete Action Plan,  Baby Steps, Just Do It, Small Successes, local sponsor,  future commitment, imagine that, corporate angel, fear less, guru review, hometown story, involve everyone, the right time,  whisper in the general's ear, guru on your side, Fear Less, mentor, early adopter, early majority, trial run, elevator pitch, evolving vision, persistent PR, smell of success.
+
 ###      3.2.4 People 
 1. **Employee turnover**
-* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food,  future commitment,   myth buster, accentuate the positive, big jolt,  the right time, involve everyone,  Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Group Identity, brown bag
+
 
 2. **Training**
-* Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Small Successes, Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes, Group Identity, Guru on Your Side, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Innovator, Hometown Story, Involve Everyone, Persistent PR, Personal Touch, Piggyback, Trial Run
+* Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles,  Just Do It, Personal Touch, Small Successes, Group Identity, Guru on Your Side, Connector, Corporate Angel, Corridor Politics, , Innovator, Hometown Story, Involve Everyone, Persistent PR,  future commitment,   big jolt,  the right time, Imagine That,  Ask for Help, Sincere Appreciation, royal audience, study group, sustained momentum
+
 3. **3.2.4.4 Individual changes**
 * Patterns: same as section one. refer to section one
 
 
 ## 3.3 Transformational/Radical change
 ### 3.3.1	implementing major strategic and cultural changes
-**Patterns:** Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection, Accentuate the positive, Concrete Action Plan, Evolving Vision, Know Yourself, Low Hanging Fruit, Ask for Help, Next Steps, Shoulder to Cry On, Small Success,  Easier Path, Know Yourself, Ask for Help,  Small Success, Time for Reflection, Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
+**Patterns:** Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself,  Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection, Accentuate the positive,  Evolving Vision, Know Yourself, Low Hanging Fruit, Next Steps,  Small Success,  Hometown Story, Imagine That,  Fear Less,  Involve Everyone, Group Identity, elevator pitch
 
 ### 3.3.2	adopting radically different technologies
-**Patterns:** Elevator Pitch, Wake-Up Call, Evolving Vision, Hometown Story, e-Forum, Personal Touch, Brown Bag, Town Hall Meeting, Do Food, Piggyback , Persistent PR, Connector, Corporate Angel, Corridor Politics, Dedicated Champion
+**Patterns:** Elevator Pitch, Wake-Up Call, Evolving Vision, Hometown Story, Personal Touch, Brown Bag, Town Hall Meeting,  Piggyback , Persistent PR, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, whisper in the general's ear, plant the seeds, local sponsor, mentor, guru on your side, trial run, early adopter, elevator pitch
 
 ### 3.3.3       making significant operating changes to meet new supply and demand
-**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection, Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
+**Patterns:** Concrete Action Plan, Easier Path, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, whisper in the generals ear, mentor, guru on your side
 
 ### 3.3.4 reforming product and service to meet unexpected competition and dramatic reductions in revenue.
-**Patterns:** Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
+**Patterns:** Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story, concrete action plan, mentor, guru on your side
 
 ## 3.4 REMEDIAL/unplanned CHANGE
-**Patterns:**
+**Patterns:**  concrete action plan, future commitment, imagine that, wake-up call, myth buster, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less, guru on your side, guru review, hometown story, involve everyone, the right time, shoulder to cry on, involve everyone, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side
 
+# changing an exciting process
+* patterns: concrete action plan, future commitment, imagine that, accentuate the positive, big jolt, champion skeptic, corporate angel, fear less,  involve everyone, the right time, personal touch, ask for help, imagine that, whisper in the general's ear, guru on your side,  Hometown Story,  Fear Less, Ask for Help, mentor, easier path, smell of success, innovator, sustained momentum
 
-
+# Introducing a new  process
+* patterns:  Easier Path,  Small Success, Time for Reflection,   Evolving Vision,  Ask for Help, Next Steps, concrete action plan, future commitment, imagine that,  myth buster,  big jolt, champion skeptic, guru review, involve everyone, the right time, whisper in the general's ear, Fear Less,  concrete action plan, mentor, guru on your side, bridge builder, study group, tailor made
 
 
 Reference:
