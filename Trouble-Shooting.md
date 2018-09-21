@@ -136,9 +136,9 @@ In this part of trouble shooting, there is a suggested change management process
 5. **downsizing**
 * Patterns: 
 ### 3.2.2 creating new products or services
-**Patterns: **
+**Patterns:**
 ### 3.2.3 implementing new technology.
-**Patterns: **
+**Patterns:**
 ###      3.2.4 People 
 1. **Employee turnover**
 * Patterns: 
