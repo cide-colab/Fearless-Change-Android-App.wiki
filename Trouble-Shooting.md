@@ -140,29 +140,29 @@ Patterns:
 ### 3.2.3 implementing new technology.
      Patterns: 
 ###      3.2.4 People 
-**3.2.4.1 Employee turnover**
+* **3.2.4.1 Employee turnover**
           Patterns: 
-** 3.2.4.2 Employee layoff**
+* **3.2.4.2 Employee layoff**
           Patterns: 
-** 3.2.4.3 Training**
-          Patterns: 
-** 3.2.4.4 Individual changes**
+* **3.2.4.3 Training**
+Patterns: 
+* **3.2.4.4 Individual changes**
           Patterns: 
 ###       3.2.5 culture change
-** 3.2.5.1 change in policies**
+* **3.2.5.1 change in policies**
           Patterns: 
-** 3.2.5.2 cultural integration**
-          Patterns: 
+* **3.2.5.2 cultural integration**
+Patterns: 
 
 ## 3.3 Transformational/Radical change
 ### 3.3.1	implementing major strategic and cultural changes
-     Patterns: 
+Patterns: 
 ### 3.3.2	adopting radically different technologies
-     Patterns: 
+Patterns: 
 ### 3.3.3       making significant operating changes to meet new supply and demand
-     Patterns: 
+Patterns: 
 ### 3.3.4 reforming product and service to meet unexpected competition and dramatic reductions in revenue.
-     Patterns: 
+Patterns: 
 
 ## 3.4 REMEDIAL/unplanned CHANGE
 Patterns: 
