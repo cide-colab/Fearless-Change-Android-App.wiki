@@ -114,7 +114,7 @@ In this part of trouble shooting, there is a suggested change management process
 
 **Patterns:** Guru Review, Time for Reflection
 
-# 3. Change in small organization
+#3. Change in small organization
  ## 3.1 Developmental change
      ### 3.1.1 Process change
      Patterns: 
