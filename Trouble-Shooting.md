@@ -149,9 +149,9 @@ In this part of trouble shooting, there is a suggested change management process
 4. **3.2.4.4 Individual changes**
 * Patterns: 
 ###       3.2.5 culture change
-1. **3.2.5.1 change in policies**
-        * Patterns: 
-2. **3.2.5.2 cultural integration**
+1. **change in policies**
+* Patterns: 
+2. **cultural integration**
 * Patterns: 
 
 ## 3.3 Transformational/Radical change
