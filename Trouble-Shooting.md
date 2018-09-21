@@ -117,7 +117,7 @@ In this part of trouble shooting, there is a suggested change management process
 #   Change in small organization
 ##   3.1 Developmental change
 ###    3.1.1 Process change
-**Patterns:** 
+**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection, Accentuate the positive,  Evolving Vision,  Ask for Help, Next Steps, Shoulder to Cry On, S
  ###   3.1.2 process enhancements
 **Patterns:**
 ###    3.1.3 Change of knowledge asset
@@ -126,43 +126,36 @@ In this part of trouble shooting, there is a suggested change management process
 ## 3.2 Transitional change/incremental change
 ### 3.2.1 Structural change
  1. **corporate restructures**
-*  Patterns:
+*  Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
 2. **mergers**
-* Patterns: 
-3. **acquisitions**
-* Patterns:
-4. **Demerger**
-* Patterns:
-5. **downsizing**
-* Patterns: 
+* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+
 ### 3.2.2 creating new products or services
 **Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 ### 3.2.3 implementing new technology.
 **Patterns:** Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes
 ###      3.2.4 People 
 1. **Employee turnover**
-* Patterns: 
-2. **Employee layoff**
-*  Patterns: 
-3. **Training**
-* Patterns: 
-4. **3.2.4.4 Individual changes**
+* Patterns: Concrete Action Plan, Emotional Connection, Go-To Person, Myth Buster, Brown Bag, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Do Food
+
+2. **Training**
+* Patterns: Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Small Successes, Accentuate the positive, Concrete Action Plan, Low Hanging Fruit, Pick Your Battles, Ask for Help, Baby Steps, Just Do It, Personal Touch, Small Successes, Group Identity, Guru on Your Side, Connector, Corporate Angel, Corridor Politics, Dedicated Champion, Innovator, Hometown Story, Involve Everyone, Persistent PR, Personal Touch, Piggyback, Trial Run
+3. **3.2.4.4 Individual changes**
 * Patterns: same as section one. refer to section one
-###       3.2.5 culture change
-1. **change in policies**
-* Patterns: 
-2. **cultural integration**
-* Patterns: 
+
 
 ## 3.3 Transformational/Radical change
 ### 3.3.1	implementing major strategic and cultural changes
-**Patterns:**
+**Patterns:** Concrete Action Plan, Easier Path, Emotional Connection, Know Yourself, Low Hanging Fruit, Ask for Help, Baby Steps, Just Do It, Mentor, Personal Touch, Shoulder to Cry On, Sincere Appreciation, Stay in Touch, Time for Reflection, Accentuate the positive, Concrete Action Plan, Evolving Vision, Know Yourself, Low Hanging Fruit, Ask for Help, Next Steps, Shoulder to Cry On, Small Success,  Easier Path, Know Yourself, Ask for Help,  Small Success, Time for Reflection, Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
+
 ### 3.3.2	adopting radically different technologies
-**Patterns:**
+**Patterns:** Elevator Pitch, Wake-Up Call, Evolving Vision, Hometown Story, e-Forum, Personal Touch, Brown Bag, Town Hall Meeting, Do Food, Piggyback , Persistent PR, Connector, Corporate Angel, Corridor Politics, Dedicated Champion
+
 ### 3.3.3       making significant operating changes to meet new supply and demand
-**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection
+**Patterns:** Concrete Action Plan, Easier Path, Know Yourself, Ask for Help, Low Hanging Fruit, Small Success, Time for Reflection, Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
+
 ### 3.3.4 reforming product and service to meet unexpected competition and dramatic reductions in revenue.
-**Patterns:**
+**Patterns:** Emotional Connection, Hometown Story, Imagine That, Personal Touch, Shoulder to Cry On, Fear Less, Ask for Help, Sincere Appreciation, Involve Everyone, Group Identity, Hometown Story
 
 ## 3.4 REMEDIAL/unplanned CHANGE
 **Patterns:**
