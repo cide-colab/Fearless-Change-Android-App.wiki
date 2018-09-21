@@ -26,21 +26,27 @@ _Manage UI-related data in a lifecycle-conscious way_
 
 _mehr dazu: https://developer.android.com/jetpack/ die gesamte app ist am ehesten an den Jetpack Komponenten orientiert_
 
-Layer Architecture:
-
+~~Layer Architecture:~~
+_Dieses Bild könnte zu den Architekturkomponenten_
 _https://www.google.de/search?q=jetpack+android&rlz=1C1ASRM_enDE702DE702&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjZ_4WEt8vdAhVJCxoKHa4EC8EQ_AUIDCgD&biw=1920&bih=938#imgrc=aOO0aYrAIRd2XM:_
 
 * Insert Picture of different used Layers in general ("Big picture") Views -> Fragments -> Activites -> ViewModel -> Repository -> Dao -> Database
 
-Describing architecture of each component:
-* Dashboard
-* Notes
-* CardDetail
-* Search
-* Settings
+~~Describing architecture of each component:~~
+* ~~Dashboard~~
+* ~~Notes~~
+* ~~CardDetail~~
+* ~~Search~~
+* ~~Settings~~
 
 Used Patterns:
-* Viewmodel
+* ~~Viewmodel~~
+* _Delegation Pattern (bei PatternCards)_
+* _Singleton Pattern (nach Java Stil nicht nach Kotlin Stil in AppDatabase)_
+* _Adapter Pattern (bei so ziemlich allen Views)_
+
+_Auch verwendet aber kein Pattern:_
+_Kotlin extensions (in AndroidExtensions)_
 
 Database Description:
 * Insert ER-Model
