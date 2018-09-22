@@ -49,4 +49,4 @@ _Auch verwendet aber kein Pattern:_
 _Kotlin extensions (in AndroidExtensions)_
 
 Database Description:
-* Insert ER-Model
+![Entity-Relationship-Model](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/ER-Model.png)
