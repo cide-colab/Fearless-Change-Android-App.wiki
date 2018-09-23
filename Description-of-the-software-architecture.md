@@ -12,7 +12,7 @@ For Android-Developing the Android-SDK is necessary. But what should be discusse
 
 * _Room:_ See in section "database".
 
-**Layers of the architecture: ** The application has different layers, that are similar in the whole app. The following image shows the general relationships beteween them. 
+**Layers of the architecture:** The application has different layers, that are similar in the whole app. The following image shows the general relationships beteween them. 
 **_TO DISCUSS: Fragment/Activity injects the Layouts. But is it in the Layer in top or in bottom of the fragment/activity?_**
 
 ![Different Layers in the App](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/LayerDiagramm.png)
