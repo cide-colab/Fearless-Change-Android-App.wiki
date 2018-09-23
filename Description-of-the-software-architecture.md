@@ -12,6 +12,7 @@ For Android-Developing the Android-SDK is necessary. But what should be discusse
 
 * _Room:_ See in section "database".
 
+**Layers of the architecture: ** The application has different layers, that are similar in the whole app. The following image shows the general relationships beteween them. 
 **_TO DISCUSS: Fragment/Activity injects the Layouts. But is it in the Layer in top or in bottom of the fragment/activity?_**
 
 ![Different Layers in the App](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/LayerDiagramm.png)
@@ -20,7 +21,7 @@ In following image is it shown for the Dashboard as an example. Helper classes l
 
 ![Layer Example for the Dashboard](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/DashboardDiagram.png)
 
-Used Patterns:
+**Used Patterns:**
 * _Delegation Pattern (bei PatternCards)_
 * _Singleton Pattern (nach Java Stil nicht nach Kotlin Stil in AppDatabase)_
 * _Adapter Pattern (bei so ziemlich allen Views)_
@@ -28,7 +29,7 @@ Used Patterns:
 _Auch verwendet aber kein Pattern:_
 _Kotlin extensions (in AndroidExtensions)_
 
-Database:
+**Database:**
 The data is saved in an Android-SQLite-Database. But there is an additional Layer above the database that we used. That is the "Room Persistence Library" which makes it easier to work with the database. More information about that library can be found here: `https://developer.android.com/topic/libraries/architecture/room`
 
 The data is organised in an classical SQL-Scheme which is documented in the following Entity-Relationship-Model:
