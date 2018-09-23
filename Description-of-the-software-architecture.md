@@ -43,5 +43,6 @@ _Kotlin extensions (in AndroidExtensions)_
 
 Database:
 The data is saved in an Android-SQLite-Database. But there is an additional Layer above the database that we used. That is the "Room Persistence Library" which makes it easier to work with the database. More information about that library can be found here: `https://developer.android.com/topic/libraries/architecture/room`
+
 The data is organised in an classical SQL-Scheme which is documented in the following Entity-Relationship-Model:
 ![Entity-Relationship-Model](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/ER-Model.png)
