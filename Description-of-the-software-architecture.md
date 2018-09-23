@@ -20,6 +20,8 @@ _mehr dazu: https://developer.android.com/jetpack/ die gesamte app ist am eheste
 
 ![Different Layers in the App](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/LayerDiagramm.png)
 
+In following image is it shown for the Dashboard as an example. Helper classes like adapters or initializers are not shown because they would make the image more complex and are not mandatory for understanding the basic architecture.
+
 ![Layer Example for the Dashboard](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/DashboardDiagram.png)
 
 _Dieses Bild könnte zu den Architekturkomponenten_
