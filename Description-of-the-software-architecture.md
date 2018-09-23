@@ -12,7 +12,7 @@ For Android-Developing the Android-SDK is necessary. But what should be discusse
 
 * _Room:_ See in section "database".
 
-**Layers of the architecture:** The application has different layers, that are similar in the whole app. The following image shows the general relationships beteween them. 
+**Layers of the architecture:** The application has different layers, that are similar in the whole app. The following image shows the general relationships beteween them. On top of all there are the layouts which are filled with data from fragments or activities. Activities can also inject other fragments. Both, activities and fragments, receive their data from the ViewModel, where all UI-related data is stored. The ViewModels get their data from the different repositories. Actual the repositories just chains the functions of the DAOs to the ViewModels. But they make it easier when for example a backend is connected to the app because here is the process of retreiving data capsuled. The repositories decide from where the data will be fetched, not the ViewModel itself. At this moment there are only the DAOs which accessing the local SQLite-database.
 **_TO DISCUSS: Fragment/Activity injects the Layouts. But is it in the Layer in top or in bottom of the fragment/activity?_**
 
 ![Different Layers in the App](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/LayerDiagramm.png)
