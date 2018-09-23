@@ -8,13 +8,9 @@ For Android-Developing the Android-SDK is necessary. But what should be discusse
 * _Lifecycles:_ This component manages the lifecycles of activities and fragments in the app. For example when navigating from the dashboard activity to the search acitivity, the lifecycle-status of both activities changes. The Lifecycles-Component helps to react to this changes and handle them.
 * _LiveData:_ LiveData is an observable to inform the activities and fragments about changes on the data in the database. But it is more then a classic observable. It works together with the Lifecylcles-Component and throws only, when the lifecycle is in active state. So it is not necessary to manually check if data is updated every time. For example when a pattern is markes as favorite in one activity, the other activity also knows this, when navigating back without a manual update.
 
-_**Room**_
-_Fluent SQLite database access_
+* _ViewModel:_ This component stores UI-Data and works also together with the lifecycle component. It helps to hold data when the component state changes or the configuration changes. For example when the user rotates the screen, the ViewModel holds the data and the developer have not to fetch the data again from database. This makes development easier and faster and increases the performance of the application, as well.
 
-_**ViewModel**_
-_Manage UI-related data in a lifecycle-conscious way_
-
-_mehr dazu: https://developer.android.com/jetpack/ die gesamte app ist am ehesten an den Jetpack Komponenten orientiert_
+* _Room:_ See in section "database".
 
 **_TO DISCUSS: Fragment/Activity injects the Layouts. But is it in the Layer in top or in bottom of the fragment/activity?_**
 
@@ -24,18 +20,7 @@ In following image is it shown for the Dashboard as an example. Helper classes l
 
 ![Layer Example for the Dashboard](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/DashboardDiagram.png)
 
-_Dieses Bild könnte zu den Architekturkomponenten_
-_https://www.google.de/search?q=jetpack+android&rlz=1C1ASRM_enDE702DE702&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjZ_4WEt8vdAhVJCxoKHa4EC8EQ_AUIDCgD&biw=1920&bih=938#imgrc=aOO0aYrAIRd2XM:_
-
-~~Describing architecture of each component:~~
-* ~~Dashboard~~
-* ~~Notes~~
-* ~~CardDetail~~
-* ~~Search~~
-* ~~Settings~~
-
 Used Patterns:
-* ~~Viewmodel~~
 * _Delegation Pattern (bei PatternCards)_
 * _Singleton Pattern (nach Java Stil nicht nach Kotlin Stil in AppDatabase)_
 * _Adapter Pattern (bei so ziemlich allen Views)_
