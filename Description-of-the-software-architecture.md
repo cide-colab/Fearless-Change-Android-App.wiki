@@ -1,16 +1,10 @@
 Programming Language:
-* Kotlin
+As programming language was choosen Kotlin instead of Java. That is because Kotlin has some features that makes developing easier and faster than developing with Java for example the handling of Nullables. In addition Kotlin is meanwhile the official programming language for Android.
 
-Used Frameworks:
-* Android SDK, API-Level 27
+Android SDK:
+For Android-Developing the Android-SDK is necessary. But what should be discussed is the minimum used version of the sdk. Newer versions offers more features but are not comatible with older Versions of Android. Lower API-Levels are more compatible but missing important features. So in this project is used the API-Level 21 as the minimum SDK-Version as good compromise between features and compatibility.
 
-_minSdkVersion 21 <-- Die min SDK ist die wichtige nicht die target sdk_
-
-_targetSdkVersion 27_
-
-_**Architekturkomponenten**_
-
-* ~~Room~~
+Android Jetpack:
 
 _**Lifecycles**_
 _Manage your activity and fragment lifecycles_
@@ -47,5 +41,7 @@ Used Patterns:
 _Auch verwendet aber kein Pattern:_
 _Kotlin extensions (in AndroidExtensions)_
 
-Database Description:
+Database:
+The data is saved in an Android-SQLite-Database. But there is an additional Layer above the database that we used. That is the "Room Persistence Library" which makes it easier to work with the database. More information about that library can be found here: `https://developer.android.com/topic/libraries/architecture/room`
+The data is organised in an classical SQL-Scheme which is documented in the following Entity-Relationship-Model:
 ![Entity-Relationship-Model](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/ER-Model.png)
