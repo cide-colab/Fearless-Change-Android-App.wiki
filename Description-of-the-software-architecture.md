@@ -17,8 +17,11 @@ _Manage UI-related data in a lifecycle-conscious way_
 _mehr dazu: https://developer.android.com/jetpack/ die gesamte app ist am ehesten an den Jetpack Komponenten orientiert_
 
 **_TO DISCUSS: Fragment/Activity injects the Layouts. But is it in the Layer in top or in bottom of the fragment/activity?_**
+
 ![Different Layers in the App](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/LayerDiagramm.png)
+
 ![Layer Example for the Dashboard](https://raw.githubusercontent.com/fherborn/FearlessChange/master/Pictures/DashboardDiagram.png)
+
 _Dieses Bild könnte zu den Architekturkomponenten_
 _https://www.google.de/search?q=jetpack+android&rlz=1C1ASRM_enDE702DE702&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjZ_4WEt8vdAhVJCxoKHa4EC8EQ_AUIDCgD&biw=1920&bih=938#imgrc=aOO0aYrAIRd2XM:_
 
