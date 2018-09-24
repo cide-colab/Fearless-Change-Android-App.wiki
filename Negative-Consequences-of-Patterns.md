@@ -40,19 +40,19 @@
                     
                     **"Pick Your Battles"**
                     "(Ask for help) when deciding which battles to avoid and create a backup plan for the possiblity that you made the wring choice, You might consider an effective(Champion Skeptic) to take the role of point out all the downsides of the new idea", 
-                    13,
-                    "Town Hall Meeting",
+                    
+                    **"Town Hall Meeting"**
                     "Be sure to set clear expectiations at the beginning of the meeting and remind everyone periodically", 
                     
-                    14,
-                    "Wake-up Call",
+                    
+                    **"Wake-up Call"**
                     "You´re not likly to get everyone to care about the problems, if too many people are not responding you may have to(Pick your battles) and move on", 
             
-                    15,
-                    "Ask for Help",
+                    
+                    **"Ask for Help"**
                     "Asking for help can be seen as a sign of weakness, but you can overcome this matter by creating a constructive(Group Identity) and(Involve Everyone) who has contributed to the initiative", 
                   
-                    16,
+                    
                     "Baby Steps (Step-by-step)",
                     "Remain optimistic even if you take one step forewards and two steps back, find a(Shoulder to Cry On)", 
                     17,
