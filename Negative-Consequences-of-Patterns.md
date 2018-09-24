@@ -1,26 +1,24 @@
                     
-**"Accentuate the Positive"**
-
+* **"Accentuate the Positive"**
 "Misguided optimisim can promote artificial happiness and discourage critical reflection(Mentor), Take responsibility for adressing the problems(Concrete Action Plan)"
                    
-                    **"Concrete Action Plan"**
-                    "Take time for relection about what you can do diffrently(Time for Reflection), If you 'fall of the wagon', look for a shoulder to cry on to help you and your team(Shoulder to Cry On)",
+* **"Concrete Action Plan"**
+"Take time for relection about what you can do diffrently(Time for Reflection), If you 'fall of the wagon', look for a shoulder to cry on to help you and your team(Shoulder to Cry On)",
                     
-                    **"Easier Path"**
-                    "When novelty wears off, take baby steps to tackle another obstalce(Baby Steps)",
+* **"Easier Path"**
+"When novelty wears off, take baby steps to tackle another obstalce(Baby Steps)",
                     
-                    **"Elevator Pitch"**
-                    "Stay in touch and communicate additional information with persistant PR(Stay in Touch)"             
+* * **"Elevator Pitch"**
+"Stay in touch and communicate additional information with persistant PR(Stay in Touch)"             
                     
-                    **"Emotional Connection"**
-                    "If you realize you are going to struggle with an issue(Ask for Help), To make an emotional connection with people while preparing and presenting information find(Evangilist, Bridge Builder)", 
+* **"Emotional Connection"**
+"If you realize you are going to struggle with an issue(Ask for Help), To make an emotional connection with people while preparing and presenting information find(Evangilist, Bridge Builder)", 
                     
-                    **"Evolving Vision"**
-                    "Consider involving impaitient people as(Champion Skeptics) during Milestone planing, If you or members of your team become discouraged find a(Shoulder to Cry On)", //Empty if not exists
+* **"Evolving Vision"**
+"Consider involving impaitient people as(Champion Skeptics) during Milestone planing, If you or members of your team become discouraged find a(Shoulder to Cry On)", //Empty if not exists
 
-                    
-                    **"Future Commitment"**
-                    "An agreement from everyone doesn´t guarantee that they follow through(Involve Everyone)", 
+* **"Future Commitment"**
+"An agreement from everyone doesn´t guarantee that they follow through(Involve Everyone)", 
             
                     
                    ** "Go-To Person"**
