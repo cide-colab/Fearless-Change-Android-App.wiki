@@ -1,5 +1,6 @@
                     
-                    ### **"Accentuate the Positive"**
+                    **"Accentuate the Positive"**
+
                     "Misguided optimisim can promote artificial happiness and discourage critical reflection(Mentor), Take responsibility for adressing the problems(Concrete Action Plan)"
                    
                     **"Concrete Action Plan"**
@@ -13,31 +14,31 @@
                     
                     **"Emotional Connection"**
                     "If you realize you are going to struggle with an issue(Ask for Help), To make an emotional connection with people while preparing and presenting information find(Evangilist, Bridge Builder)", 
-                    5,
-                    "Evolving Vision",
+                    
+                    **"Evolving Vision"**
                     "Consider involving impaitient people as(Champion Skeptics) during Milestone planing, If you or members of your team become discouraged find a(Shoulder to Cry On)", //Empty if not exists
 
-                    6,
-                    "Future Commitment",
+                    
+                    **"Future Commitment"**
                     "An agreement from everyone doesn´t guarantee that they follow through(Involve Everyone)", 
             
-                    7,
-                    "Go-To Person",
+                    
+                   ** "Go-To Person"**
                     "Be careful on relying on just a few individuals", //Empty if not exists
-                    8,
-                    "Imagine That",
-                    "In addition to uncovering the positive outcomes of the change try to avoid an unrealistic future(Evolving Vision)", //Empty if not exists
-                    9,
-                    "Know Yourself",
+                    
+                    **"Imagine That"**
+                    "In addition to uncovering the positive outcomes of the change try to avoid an unrealistic future(Evolving Vision)"
+                    
+                    **"Know Yourself"**
                     "If you identify essential skills you don´t have, don´t give up work harder and look for(Evangelist,Ask for Help)", //Empty if not exists
-                    10,
-                    "Low Hanging Fruit",
+                    
+                    **"Low Hanging Fruit"**
                      "Take(Time for reflection) to determine what you can do after you have achived the easy wins, Spawn more(Evangelist) and work together to accomplish bigger things", //Empty if not exists
-                    11,
-                    "Myth Buster",
+                    
+                    **"Myth Buster"**
                     "No one likes to be proven wrong and we tend to cling to our believes despite evidance to the contrary, create an(Emotional Connection) and use the(Fear Less) pattern", 
-                    12,
-                    "Pick Your Battles",
+                    
+                    **"Pick Your Battles"**
                     "(Ask for help) when deciding which battles to avoid and create a backup plan for the possiblity that you made the wring choice, You might consider an effective(Champion Skeptic) to take the role of point out all the downsides of the new idea", 
                     13,
                     "Town Hall Meeting",
