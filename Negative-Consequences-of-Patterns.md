@@ -1,17 +1,17 @@
                     
-                    1. **"Accentuate the Positive"**
+                    * **"Accentuate the Positive"**
                     "Misguided optimisim can promote artificial happiness and discourage critical reflection(Mentor), Take responsibility for adressing the problems(Concrete Action Plan)"
                    
-                    2. **"Concrete Action Plan"**
+                    * **"Concrete Action Plan"**
                     "Take time for relection about what you can do diffrently(Time for Reflection), If you 'fall of the wagon', look for a shoulder to cry on to help you and your team(Shoulder to Cry On)",
                     
-                    3. **"Easier Path"**
+                    * **"Easier Path"**
                     "When novelty wears off, take baby steps to tackle another obstalce(Baby Steps)",
                     
-                    4. **"Elevator Pitch"**
+                    * **"Elevator Pitch"**
                     "Stay in touch and communicate additional information with persistant PR(Stay in Touch)"             
                     
-                    5. **"Emotional Connection"**
+                    * **"Emotional Connection"**
                     "If you realize you are going to struggle with an issue(Ask for Help), To make an emotional connection with people while preparing and presenting information find(Evangilist, Bridge Builder)", 
                     5,
                     "Evolving Vision",
