@@ -7,6 +7,8 @@ The main purpose of the following usability-test is to clarify that the app desi
 structured and can be understood from any potential user. Therefore, the research questions
 will aim to justify the navigation concept of the app.
 
+The results of this usability test can be found on the following wiki-page: [Test Results](https://github.com/fherborn/FearlessChange/wiki/Results-of-the-usability-test)
+
 # 1. Introduction
 ## Greeting of the proband
 ### Short explanation of the test
