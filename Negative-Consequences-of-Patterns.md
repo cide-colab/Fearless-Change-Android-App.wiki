@@ -8,7 +8,7 @@
 * **"Easier Path"**
 "When novelty wears off, take baby steps to tackle another obstalce(Baby Steps)",
                     
-* * **"Elevator Pitch"**
+* **"Elevator Pitch"**
 "Stay in touch and communicate additional information with persistant PR(Stay in Touch)"             
                     
 * **"Emotional Connection"**
@@ -21,53 +21,50 @@
 "An agreement from everyone doesn´t guarantee that they follow through(Involve Everyone)", 
             
                     
-                   ** "Go-To Person"**
-                    "Be careful on relying on just a few individuals", //Empty if not exists
+* ** "Go-To Person"**
+"Be careful on relying on just a few individuals", //Empty if not exists
                     
-                    **"Imagine That"**
-                    "In addition to uncovering the positive outcomes of the change try to avoid an unrealistic future(Evolving Vision)"
+* **"Imagine That"**
+"In addition to uncovering the positive outcomes of the change try to avoid an unrealistic future(Evolving Vision)"
                     
-                    **"Know Yourself"**
-                    "If you identify essential skills you don´t have, don´t give up work harder and look for(Evangelist,Ask for Help)", //Empty if not exists
+* **"Know Yourself"**
+"If you identify essential skills you don´t have, don´t give up work harder and look for(Evangelist,Ask for Help)"
                     
-                    **"Low Hanging Fruit"**
-                     "Take(Time for reflection) to determine what you can do after you have achived the easy wins, Spawn more(Evangelist) and work together to accomplish bigger things", //Empty if not exists
+* **"Low Hanging Fruit"**
+"Take(Time for reflection) to determine what you can do after you have achived the easy wins, Spawn more(Evangelist) and work together to accomplish bigger things", //Empty if not exists
                     
-                    **"Myth Buster"**
-                    "No one likes to be proven wrong and we tend to cling to our believes despite evidance to the contrary, create an(Emotional Connection) and use the(Fear Less) pattern", 
+* **"Myth Buster"**
+"No one likes to be proven wrong and we tend to cling to our believes despite evidance to the contrary, create an(Emotional Connection) and use the(Fear Less) pattern", 
                     
-                    **"Pick Your Battles"**
-                    "(Ask for help) when deciding which battles to avoid and create a backup plan for the possiblity that you made the wring choice, You might consider an effective(Champion Skeptic) to take the role of point out all the downsides of the new idea", 
+* **"Pick Your Battles"**
+"(Ask for help) when deciding which battles to avoid and create a backup plan for the possiblity that you made the wring choice, You might consider an effective(Champion Skeptic) to take the role of point out all the downsides of the new idea", 
                     
-                    **"Town Hall Meeting"**
-                    "Be sure to set clear expectiations at the beginning of the meeting and remind everyone periodically", 
+* **"Town Hall Meeting"**
+"Be sure to set clear expectations at the beginning of the meeting and remind everyone periodically", 
                     
-                    
-                    **"Wake-up Call"**
-                    "You´re not likly to get everyone to care about the problems, if too many people are not responding you may have to(Pick your battles) and move on", 
+* **"Wake-up Call"**
+"You´re not likly to get everyone to care about the problems, if too many people are not responding you may have to(Pick your battles) and move on", 
             
-                    
-                    **"Ask for Help"**
-                    "Asking for help can be seen as a sign of weakness, but you can overcome this matter by creating a constructive(Group Identity) and(Involve Everyone) who has contributed to the initiative", 
+* **"Ask for Help"**
+"Asking for help can be seen as a sign of weakness, but you can overcome this matter by creating a constructive(Group Identity) and(Involve Everyone) who has contributed to the initiative", 
                   
+* **"Baby Steps (Step-by-step)"**
+"Remain optimistic even if you take one step forewards and two steps back, find a(Shoulder to Cry On)", 
                     
-                    "Baby Steps (Step-by-step)",
-                    "Remain optimistic even if you take one step forewards and two steps back, find a(Shoulder to Cry On)", 
-                    17,
-                    "Big Jolt",
-                    "The risk is that such events can create more enthusiasm than you can handle. Make sure you have people to help you after the speaker has gone(Ask for Help), Make sure this event is help in the context of a larger plan", 
+* **"Big Jolt"**
+"The risk is that such events can create more enthusiasm than you can handle. Make sure you have people to help you after the speaker has gone(Ask for Help), Make sure this event is help in the context of a larger plan", 
                     18,
-                    "Bridge Builder",
+                    * **"Bridge Buil,der"**
                     "", //Empty if not exist
-                    19,
-                    "Brown Bag",
-                    "Some cultures are not open to having meetings over lunch, make sure that people will accept the idea before you begin your plans",
-                    20,
-                    "Champion Skeptic ",
-                    "If the skeptics are a strong influence in the organization, be resilient and prepared to handle criticism", 
-                    21,
-                    "Connector",
-                    "Be aware of connectors who don´t support the innovation, Consider giving Connectors with a thumbs down attitude the specail role of(Champion Skeptic)", //Empty if not exists
+                   
+* **"Brown Bag"**
+"Some cultures are not open to having meetings over lunch, make sure that people will accept the idea before you begin your plans",
+                    
+* **"Champion Skeptic "**
+ "If the skeptics are a strong influence in the organization, be resilient and prepared to handle criticism", 
+                   
+* ** "Connector"**
+"Be aware of connectors who don´t support the innovation, Consider giving Connectors with a thumbs down attitude the specail role of(Champion Skeptic)", //Empty if not exists
       
                     22,
                     "Corporate Angel",
