@@ -46,5 +46,7 @@ A card can be marked as favorite by clicking on the button in the detailed view 
 The feature of strategies was abandoned at an early stage of the design of the app and will no be explained furthermore. 
 The trouble shooting feature is explained in the following wiki page: [Trouble shooting](https://github.com/fherborn/FearlessChange/wiki/Trouble-Shooting)
 
+The final stage of the features that were implemented in the app can be found in wiki page of [Feature Description](https://github.com/fherborn/FearlessChange/wiki/Description-of-the-Features-of-the-app).
+
 
  
