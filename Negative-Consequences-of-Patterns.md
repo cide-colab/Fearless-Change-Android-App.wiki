@@ -1,7 +1,7 @@
                     
-                    **"Accentuate the Positive"**
+**"Accentuate the Positive"**
 
-                    "Misguided optimisim can promote artificial happiness and discourage critical reflection(Mentor), Take responsibility for adressing the problems(Concrete Action Plan)"
+"Misguided optimisim can promote artificial happiness and discourage critical reflection(Mentor), Take responsibility for adressing the problems(Concrete Action Plan)"
                    
                     **"Concrete Action Plan"**
                     "Take time for relection about what you can do diffrently(Time for Reflection), If you 'fall of the wagon', look for a shoulder to cry on to help you and your team(Shoulder to Cry On)",
