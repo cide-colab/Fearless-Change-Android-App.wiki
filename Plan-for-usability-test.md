@@ -11,7 +11,7 @@ will aim to justify the navigation concept of the app.
 ## Greeting of the proband
 ### Short explanation of the test
 ## General Information
-Test object: App for fearless change cards
+Test object: Fearless Change App
 
 Duration: max. 10 minutes per person
 
