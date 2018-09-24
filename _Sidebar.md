@@ -1,7 +1,7 @@
 [Home](https://github.com/fherborn/FearlessChange/wiki)
 1. [Project-description](https://github.com/fherborn/FearlessChange/wiki/1.-Project-description)
 2. [Conceptual-Thinking-phase](https://github.com/fherborn/FearlessChange/wiki/2.-Conceptual-Thinking-phase)
-   2.1 [Workshop-with-Mary-Lynn-Manns](https://github.com/fherborn/FearlessChange/wiki/2.1-Workshop-with-Mary-Lynn-Manns)
+   * [Workshop-with-Mary-Lynn-Manns](https://github.com/fherborn/FearlessChange/wiki/2.1-Workshop-with-Mary-Lynn-Manns)
 3. [Description-of-the-Features-of-the-app](https://github.com/fherborn/FearlessChange/wiki/3.-Description-of-the-Features-of-the-app)
    * [Trouble-Shooting](https://github.com/fherborn/FearlessChange/wiki/3.1-Trouble-Shooting)
    * [Negative-Consequences-of-Patterns](https://github.com/fherborn/FearlessChange/wiki/3.2-Negative-Consequences-of-Patterns)
